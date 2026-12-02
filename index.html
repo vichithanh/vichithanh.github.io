@@ -71,6 +71,10 @@ footer{padding:26px 0 38px;color:var(--muted);font-size:14px;line-height:2}.back
 .publication-rank--q2,.publication-rank--a{background:#e8effa;color:#294f80;border-color:#294f8040}
 .publication-rank--q3,.publication-rank--b{background:#fff1d9;color:#785000;border-color:#78500040}
 .publication-rank--q4,.publication-rank--c{background:#f3eafa;color:#6c4384;border-color:#6c438440}
+
+/* Frame the original portrait around the face and upper body at every avatar size. */
+.avatar-crop{display:block;position:relative;overflow:hidden}.avatar-crop img{position:absolute;width:190%;max-width:none;height:auto;left:-62%;top:-14%}
+@media(max-width:420px){.avatar-crop{position:absolute}}
 </style>
 </head>
 <body>
@@ -87,7 +91,7 @@ footer{padding:26px 0 38px;color:var(--muted);font-size:14px;line-height:2}.back
 </div>
 <p class="intro-contact"><a href="#contact">Get in touch</a></p>
 </div>
-<img class="avatar" src="images/avatar5.png" alt="Portrait of Chi Thanh Vi" width="148" height="148"></section>
+<span class="avatar avatar-crop"><img src="images/avatar-portrait-2026.jpg" alt="Portrait of Chi Thanh Vi" width="1707" height="2091"></span></section>
 <section id="research_themes"><h2>Research interests</h2>
 <div class="section-body">
 <ul class="interests">

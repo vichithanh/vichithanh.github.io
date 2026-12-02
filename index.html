@@ -75,6 +75,13 @@ footer{padding:26px 0 38px;color:var(--muted);font-size:14px;line-height:2}.back
 /* Frame the original portrait around the face and upper body at every avatar size. */
 .avatar-crop{display:block;position:relative;overflow:hidden}.avatar-crop img{position:absolute;width:190%;max-width:none;height:auto;left:-62%;top:-14%}
 @media(max-width:420px){.avatar-crop{position:absolute}}
+
+/* Keep each research theme contained while text flows around its left-hand image. */
+.research-theme{display:flow-root;margin-top:28px}
+.research-theme h3{margin:0 0 18px}
+.research-theme .image{float:left;width:min(38%,280px);margin:4px 24px 12px 0}
+.research-theme .image img{width:100%;height:auto;margin:0}
+@media(max-width:600px){.research-theme .image{float:none;width:min(320px,100%);margin:0 0 20px}}
 </style>
 </head>
 <body>
@@ -103,27 +110,26 @@ footer{padding:26px 0 38px;color:var(--muted);font-size:14px;line-height:2}.back
 				<p>
 					My research primarily focuses on the following themes: 
 				</p>
-				<span class="image right"> <img src="images/EEG_DFLIP_Setup.jpg" alt="EEG research setup" loading="lazy"> </span> 
-				<h3>
+				<div class="research-theme"><h3>
 					Brain Computer Interface 
 				</h3>
-				<p>
+<span class="image left"> <img src="images/EEG_DFLIP_Setup.jpg" alt="EEG research setup" loading="lazy"> </span>
+<p>
 					A Brain–Computer Interface (BCI) is a technology that enables communication and interaction between humans and computers through the measurement and interpretation of brain activity. Early BCI research primarily focused on assisting people with severe motor disabilities, such as individuals with locked-in syndrome, by translating neural signals into external commands for communication and control.
 				</p>
 				<p>
 					Today, advances in wearable sensing, Artificial Intelligence, and Electroencephalography (EEG) have expanded BCIs beyond clinical applications into everyday Human–Computer Interaction (HCI). Modern BCIs can support healthy users by enabling neuroadaptive and human-aware systems that measure cognitive and emotional states such as attention, mental workload, stress, fatigue, and engagement in real time. These technologies open new possibilities for adaptive learning, digital wellbeing, immersive interaction, assistive technologies, and future Human–AI systems that respond intelligently to users’ mental states and experiences.
-				</p>
-				<br>
-				<span class="image left"> <img src="images/LeviSenseExp1.png" alt="LeviSense multisensory food experiment" loading="lazy"> </span> 
-				<h3>
+				</p></div>
+<div class="research-theme"><h3>
 					Multisensory Interface &amp; Novel Interaction Design 
 				</h3>
-				<p>
+<span class="image left"> <img src="images/LeviSenseExp1.png" alt="LeviSense multisensory food experiment" loading="lazy"> </span>
+<p>
 					When interacting with computers, people primarily rely on vision, audition, and touch, while taste and smell remain largely underexplored in mainstream Human-Computer Interaction (HCI). My research investigates how emerging technologies can meaningfully integrate multisensory experiences - including tactile, gustatory, and olfactory stimulation - into interactive systems. This involves understanding not only how to design and deliver such sensory experiences, but also how humans perceive, combine, and cognitively process multiple sensory modalities simultaneously.
 				</p>
 				<p>
 					Through this research, I explore new forms of multisensory interaction that extend beyond traditional screen-based interfaces, enabling richer, more immersive, and emotionally engaging experiences. My work spans digital taste and smell interfaces, multisensory food interaction, neuroadaptive systems, and immersive computing, with applications in healthcare, wellbeing, entertainment, education, and future Human-AI interaction. A key focus of my research is understanding the perceptual, cognitive, and psychological limitations that arise when multiple senses are stimulated together, and how these insights can inform the design of more effective and human-centred interactive technologies.
-				</p>
+				</p></div>
 				<br>
 			</div></section>
 <section id="publications"><h2>Publications</h2>

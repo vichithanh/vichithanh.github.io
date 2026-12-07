@@ -1,0 +1,757 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Chi Thanh Vi - Human–Computer Interaction</title>
+<meta name="description" content="Chi Thanh Vi, Lecturer at UEH Institute of Innovation. Research in human–computer interaction, brain–computer interfaces and multisensory experiences.">
+<link rel="icon" href="images/favicon.ico">
+<style>
+:root{color-scheme:light;--ink:#182c3b;--muted:#536571;--accent:#1d5c7a;--line:#dce5eb;--soft:#f3f7fa;--width:1080px}
+*{box-sizing:border-box}html{scroll-behavior:auto;scroll-padding-top:0}
+body{margin:0;color:var(--ink);background:#fff;font:16px/1.75 system-ui,-apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif;-webkit-font-smoothing:antialiased}
+body>header,main,footer{width:min(var(--width),calc(100% - 40px));margin-inline:auto}
+a{color:var(--accent);text-underline-offset:4px;text-decoration-thickness:1px;overflow-wrap:anywhere}a:hover{color:#10374b;text-decoration-thickness:2px}
+a:focus-visible{outline:2px solid var(--accent);outline-offset:5px;border-radius:2px}
+body>header{padding:22px 0 18px;border-bottom:1px solid var(--line)}.name{font-size:17px;font-weight:650;text-decoration:none;color:var(--ink)}
+nav{display:flex;flex-wrap:wrap;gap:2px 18px}header nav{margin-top:10px;font-size:14px}nav a{min-height:44px;display:inline-flex;align-items:center;text-decoration:none}nav a:hover{text-decoration:underline}
+header nav a[aria-current]{color:var(--ink);text-decoration:underline;text-decoration-thickness:2px}
+main{padding-top:42px}main:focus{outline:none}section{padding:36px 0;border-bottom:1px solid var(--line);scroll-margin-top:96px;min-width:0}
+h1,h2{font-family:Georgia,"Times New Roman",serif;font-weight:400;letter-spacing:-.035em}
+h1{font-size:clamp(38px,7vw,60px);line-height:1.12;margin:0 0 18px}h2{font-size:28px;line-height:1.25;margin:0 0 26px}h3{font-size:18px;line-height:1.5;margin:30px 0 12px;font-weight:600;letter-spacing:-.01em}h4{font-size:17px;line-height:1.5;font-weight:600;margin:0 0 8px}
+p{margin:0 0 18px}p:last-child{margin-bottom:0}ul,ol{padding-left:20px;margin:0 0 22px}li{margin-bottom:7px}b,strong{font-weight:600}
+.intro{display:grid;grid-template-columns:minmax(0,1fr) 76px;gap:18px;padding-top:0;padding-bottom:40px}.intro>div{min-width:0}.avatar{width:76px;height:94px;object-fit:cover;border-radius:4px}
+.eyebrow{font-size:14px;color:var(--muted);line-height:1.7;margin-bottom:22px}.meta{color:var(--muted)}
+.profiles{display:flex;flex-wrap:wrap;gap:0 18px;font-size:14px;margin-top:24px}.profiles a{min-height:44px;display:inline-flex;align-items:center}
+.intro-contact{margin-top:18px}.intro-contact a{display:inline-block;border-bottom:1px solid var(--accent);padding:4px 0;text-decoration:none;font-weight:600}
+.section-body{min-width:0}.section-intro{color:var(--muted);margin-bottom:16px}.year-nav,.background-nav{font-size:14px;gap:0 16px;margin:0 0 26px}
+.publication-year{margin-bottom:38px}.publication{padding:20px 0;margin:0;border-bottom:1px solid var(--line)}.publication:last-child{border:0;padding-bottom:0}.publication:first-child{padding-top:0}
+.publication h4 a{color:var(--ink);text-decoration:none}.publication h4 a:hover{text-decoration:underline;color:var(--accent)}.authors{font-size:14px;color:var(--muted);margin:0 0 6px}.venue{font-size:14px;line-height:1.75;color:var(--muted)}.venue a{display:inline-block;min-height:28px}
+#publications h3{font-family:Georgia,"Times New Roman",serif;font-size:25px;font-weight:400;color:var(--accent);margin:30px 0 20px;scroll-margin-top:104px}
+.image{display:block}.image img{display:block;width:min(320px,100%);height:auto;border-radius:3px;margin:24px 0}.interests{margin-bottom:24px}
+.dated-entry{padding:16px 0;display:grid;gap:4px;border-bottom:1px solid var(--line)}.dated-entry:last-child{border:0}.date{font-size:14px;color:var(--muted);font-variant-numeric:tabular-nums}.entry-copy{min-width:0}
+#service p>b{font-size:13px;letter-spacing:.07em;color:var(--muted)}#service p{margin-bottom:28px}.contact{list-style:none;padding:0}.contact li{margin:4px 0}
+footer{padding:26px 0 38px;color:var(--muted);font-size:14px;line-height:2}.back-top{display:block;margin-top:14px}
+.skip{position:absolute;top:-80px;left:20px;background:white;padding:10px;z-index:20}.skip:focus{top:8px}
+@media(min-width:700px){body>header,main,footer{width:min(var(--width),calc(100% - 80px))}body>header{display:flex;align-items:center;justify-content:space-between;gap:24px}header nav{margin:0;gap:0 22px}main{padding-top:64px}.intro{grid-template-columns:minmax(0,1fr) 150px;gap:52px;padding-bottom:58px}.avatar{width:150px;height:186px}.dated-entry{grid-template-columns:135px minmax(0,1fr);gap:22px}.back-top{float:right;margin:0}}
+@media(min-width:1000px){body>header{position:sticky;top:0;background:#fff;z-index:10}.intro{padding-left:208px;grid-template-columns:minmax(0,1fr) 166px;gap:46px}.avatar{width:166px;height:204px}section:not(.intro){display:grid;grid-template-columns:160px minmax(0,1fr);gap:48px;padding:52px 0}section>h2{font-size:27px;margin:0}section>h2:before{content:"";display:block;width:28px;height:2px;background:var(--accent);margin-bottom:15px}.section-body>h3:first-child{margin-top:0}}
+@media(max-width:420px){.intro{display:block;position:relative}.intro h1{padding-right:66px;font-size:36px}.avatar{position:absolute;right:0;top:0;width:56px;height:70px}.intro .eyebrow{padding-right:60px}}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+@media print{body{font-size:11pt}body>header,main,footer{width:100%}header nav,.skip,.intro-contact,.year-nav,.background-nav,.back-top{display:none}body>header{position:static}section:not(.intro){display:block}h2,h3,h4{break-after:avoid}.publication,.dated-entry{break-inside:avoid}}
+
+/* Official Altmetric donuts stay beside titles without narrowing entries lacking data. */
+.publication-heading{display:flex;align-items:flex-start;gap:14px}
+.publication-heading h4{flex:1;min-width:0}
+.publication-heading .altmetric-embed{flex:0 0 auto}
+.publication-heading .altmetric-embed:empty{display:none}
+@media print{.publication-heading .altmetric-embed{display:none}}
+
+/* Locally rendered paper previews keep publication entries independent of badge services. */
+.publication.with-preview{display:grid;grid-template-columns:104px minmax(0,1fr);gap:24px;align-items:start}
+.publication-content{min-width:0}
+.paper-preview{display:block;line-height:0;border:1px solid var(--line);border-radius:3px;background:#fff;overflow:hidden;box-shadow:0 2px 7px rgba(24,44,59,.07)}
+.paper-preview img{display:block;width:100%;height:auto}
+.paper-preview:hover{border-color:var(--accent);box-shadow:0 3px 10px rgba(24,44,59,.13)}
+@media(max-width:600px){.publication.with-preview{grid-template-columns:72px minmax(0,1fr);gap:16px}.publication-heading{flex-wrap:wrap;gap:8px}.publication-heading h4{flex-basis:100%}}
+@media print{.paper-preview{box-shadow:none}.publication.with-preview{grid-template-columns:72px minmax(0,1fr);gap:16px}}
+
+/* One publication-type tag per entry; acceptance remains a separate status. */
+.publication-tags{display:flex;flex-wrap:wrap;gap:7px;margin:0 0 10px}.publication-tag{display:inline-block;padding:2px 9px;border-radius:4px;font-size:12px;font-weight:600;line-height:1.7;border:1px solid transparent}.publication-tag-key{display:flex;flex-wrap:wrap;align-items:center;gap:7px;margin:0 0 12px}.publication-tag-key-label{font-size:13px;color:var(--muted);margin-right:3px}.publication-tag-note{font-size:13px;color:var(--muted);margin-bottom:20px}
+.publication-tag--journal{background:#fbe5e9;color:#962b46;border-color:#962b4640}
+.publication-tag--conference{background:#e5f3ed;color:#216044;border-color:#21604430}
+.publication-tag--chapter{background:#f0eafa;color:#62428b;border-color:#62428b30}
+.publication-tag--book{background:#fbe8f0;color:#8a3158;border-color:#8a315830}
+.publication-tag--thesis{background:#fff1d6;color:#795000;border-color:#79500030}
+.publication-tag--report{background:#e9edf1;color:#465465;border-color:#46546530}
+.publication-tag--magazine{background:#fceadd;color:#8b431d;border-color:#8b431d30}
+
+/* Source-linked venue rankings; absent rankings render no badge. */
+.publication-rank{text-decoration:none}.publication-rank:hover{text-decoration:underline}.publication-rank:focus-visible{outline:2px solid var(--accent);outline-offset:3px}
+.publication-rank--q1,.publication-rank--astar{background:#e4f2eb;color:#20563e;border-color:#20563e40}
+.publication-rank--q2,.publication-rank--a{background:#e8effa;color:#294f80;border-color:#294f8040}
+.publication-rank--q3,.publication-rank--b{background:#fff1d9;color:#785000;border-color:#78500040}
+.publication-rank--q4,.publication-rank--c{background:#f3eafa;color:#6c4384;border-color:#6c438440}
+
+/* Frame the original portrait around the face and upper body at every avatar size. */
+.avatar-crop{display:block;position:relative;overflow:hidden}.avatar-crop img{position:absolute;width:190%;max-width:none;height:auto;left:-62%;top:-14%}
+@media(max-width:420px){.avatar-crop{position:absolute}}
+
+/* Keep each research theme contained while text flows around its left-hand image. */
+.research-theme{display:flow-root;margin-top:28px}
+.research-theme h3{margin:0 0 18px}
+.research-theme .image{float:left;width:min(38%,280px);margin:4px 24px 12px 0}
+.research-theme .image img{width:100%;height:auto;margin:0}
+@media(max-width:600px){.research-theme .image{float:none;width:min(320px,100%);margin:0 0 20px}}
+.publication-download{font-size:14px;margin:8px 0 0}
+</style>
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<header><a class="name" href="index.html">Chi Thanh Vi</a><nav aria-label="Main navigation"><a href="#home">About</a><a href="#research_themes">Research</a><a href="#publications">Publications</a><a href="#teaching">Teaching</a><a href="#bio">Background</a><a href="#contact">Contact</a></nav></header>
+<main id="main" tabindex="-1"><section class="intro" id="home"><div>
+<h1>Chi Thanh Vi</h1>
+<p class="meta eyebrow">PhD · he/him/his<br>Lecturer, UEH Institute of Innovation</p>
+<p>I am a Lecturer at the <a href="https://uii.ueh.edu.vn/vi/" target="_blank">UEH Institute of Innovation</a>, University of Economics Ho Chi Minh City</p>
+<p>My research explores Human–Computer Interaction, bringing together neurotechnology, wearable computing and multisensory interfaces to create intuitive, meaningful and inclusive user experiences.</p>
+<p>I received my PhD in Computer Science from the University of Bristol in 2014, supervised by Professor Sriram Subramanian. Previously, I held teaching and research positions in Vietnam and at the Universities of Sussex and Bristol.</p>
+<div class="profiles" aria-label="Academic and professional profiles">
+<a href="https://scholar.google.co.uk/citations?user=CnWxmt8AAAAJ&amp;hl=en" target="_blank">Google Scholar</a><a href="https://www.scopus.com/authid/detail.uri?authorId=55247108300" target="_blank">Scopus</a><a href="https://orcid.org/0000-0002-1686-5549" target="_blank">ORCID</a><a href="https://dblp.org/pid/48/11300.html" target="_blank">DBLP</a><a href="https://www.linkedin.com/in/chi-thanh-vi-a89a9b23/" target="_blank">LinkedIn</a>
+</div>
+<p class="intro-contact"><a href="#contact">Get in touch</a></p>
+</div>
+<span class="avatar avatar-crop"><img src="images/avatar-portrait-2026.jpg" alt="Portrait of Chi Thanh Vi" width="1707" height="2091"></span></section>
+<section id="research_themes"><h2>Research interests</h2>
+<div class="section-body">
+<ul class="interests">
+<li>Human–Computer Interaction and novel interaction design</li>
+<li>Brain–Computer Interfaces and neuroadaptive systems</li>
+<li>Multisensory experiences: taste, smell and touch</li>
+<li>Experimental psychology and human-centred AI</li>
+</ul>
+				<p>
+					My research primarily focuses on the following themes: 
+				</p>
+				<div class="research-theme"><h3>
+					Brain Computer Interface 
+				</h3>
+<span class="image left"> <img src="images/EEG_DFLIP_Setup.jpg" alt="EEG research setup" loading="lazy"> </span>
+<p>
+					A Brain–Computer Interface (BCI) is a technology that enables communication and interaction between humans and computers through the measurement and interpretation of brain activity. Early BCI research primarily focused on assisting people with severe motor disabilities, such as individuals with locked-in syndrome, by translating neural signals into external commands for communication and control.
+				</p>
+				<p>
+					Today, advances in wearable sensing, Artificial Intelligence, and Electroencephalography (EEG) have expanded BCIs beyond clinical applications into everyday Human–Computer Interaction (HCI). Modern BCIs can support healthy users by enabling neuroadaptive and human-aware systems that measure cognitive and emotional states such as attention, mental workload, stress, fatigue, and engagement in real time. These technologies open new possibilities for adaptive learning, digital wellbeing, immersive interaction, assistive technologies, and future Human–AI systems that respond intelligently to users’ mental states and experiences.
+				</p></div>
+<div class="research-theme"><h3>
+					Multisensory Interface &amp; Novel Interaction Design 
+				</h3>
+<span class="image left"> <img src="images/LeviSenseExp1.png" alt="LeviSense multisensory food experiment" loading="lazy"> </span>
+<p>
+					When interacting with computers, people primarily rely on vision, audition, and touch, while taste and smell remain largely underexplored in mainstream Human-Computer Interaction (HCI). My research investigates how emerging technologies can meaningfully integrate multisensory experiences - including tactile, gustatory, and olfactory stimulation - into interactive systems. This involves understanding not only how to design and deliver such sensory experiences, but also how humans perceive, combine, and cognitively process multiple sensory modalities simultaneously.
+				</p>
+				<p>
+					Through this research, I explore new forms of multisensory interaction that extend beyond traditional screen-based interfaces, enabling richer, more immersive, and emotionally engaging experiences. My work spans digital taste and smell interfaces, multisensory food interaction, neuroadaptive systems, and immersive computing, with applications in healthcare, wellbeing, entertainment, education, and future Human-AI interaction. A key focus of my research is understanding the perceptual, cognitive, and psychological limitations that arise when multiple senses are stimulated together, and how these insights can inform the design of more effective and human-centred interactive technologies.
+				</p></div>
+				<br>
+			</div></section>
+<section id="publications"><h2>Publications</h2>
+<div class="section-body">
+<p>
+					More information on <a href="https://scholar.google.co.uk/citations?user=CnWxmt8AAAAJ&amp;hl=en" target="_blank" rel="noopener noreferrer">Google Scholar</a>, <a href="https://www.scopus.com/authid/detail.uri?authorId=55247108300" target="_blank" rel="noopener noreferrer">Scopus</a>, and <a href="https://orcid.org/0000-0002-1686-5549" target="_blank" rel="noopener noreferrer">ORCID</a>. 
+				</p>
+				<p class="section-intro">Conference papers, journal articles, chapters, and work accepted for publication.</p>
+<nav class="year-nav" aria-label="Publication years"><a href="#publications-2026">2026</a><a href="#publications-2025">2025</a><a href="#publications-2024">2024</a><a href="#publications-2023">2023</a><a href="#publications-2022">2022</a><a href="#publications-2021">2021</a><a href="#publications-2020">2020</a><a href="#publications-2018">2018</a><a href="#publications-2017">2017</a><a href="#publications-2016">2016</a><a href="#publications-2015">2015 and earlier</a></nav><h3 id="publications-2026">2026</h3>
+<div class="publication-year">
+<article class="publication with-preview"><a class="paper-preview" href="images/publication-previews/paper-sot-2026.webp" target="_blank" rel="noopener noreferrer" aria-label="View the first page of SỐT: AI-Supported Mobile Application for Dengue Haemorrhagic Fever in Southern Vietnam"><img src="images/publication-previews/paper-sot-2026.webp" alt="First page of SỐT: AI-Supported Mobile Application for Dengue Haemorrhagic Fever in Southern Vietnam" width="778" height="1100" loading="lazy" decoding="async"></a><div class="publication-content"><div class="publication-tags"><span class="publication-tag publication-tag--conference">Conference</span></div><h4>SỐT: AI-Supported Mobile Application for Dengue Haemorrhagic Fever in Southern Vietnam</h4><p class="authors">Ngoc Thi Bich Nguyen, Hanh Diem Ngo, Tuan Son Anh Huynh, and Chi Thanh Vi</p><div class="venue"><a href="https://aicon-conf.eai-conferences.org/2026/" target="_blank" rel="noopener noreferrer">6th EAI International Conference on Artificial Intelligence for Communications and Networks (EAI AICON 2026)</a>, Phu Quoc Island, Vietnam, 4–6 December 2026. <em>(Accepted for publication)</em>.</div><p class="publication-download"><a href="files/publications/2026-sot-ai-supported-mobile-application-dengue.pdf" download>[PDF]</a> <a href="files/bibtex/2026-00-sot-ai-supported-mobile-application-for-dengue-haemorrhagic-fever-in-southern-vietnam.bib" download>[BibTeX]</a></p></div></article>
+<article class="publication with-preview"><a class="paper-preview" href="images/publication-previews/paper-43865a5ebc6d45.webp" target="_blank" rel="noopener noreferrer" aria-label="View the first page of Evaluating Own-Reference-Conditioned EEG Inference in a Privacy-Aware Workplace Platform"><img src="images/publication-previews/paper-43865a5ebc6d45.webp" alt="First page of Evaluating Own-Reference-Conditioned EEG Inference in a Privacy-Aware Workplace Platform" width="768" height="994" loading="lazy" decoding="async"></a><div class="publication-content"><div class="publication-tags"><span class="publication-tag publication-tag--conference">Conference</span></div><h4>Evaluating Own-Reference-Conditioned EEG Inference in a Privacy-Aware Workplace Platform</h4><p class="authors">Ngo Tran Tuan Phong, Tran Thanh Tung, and Vi Chi Thanh</p><div class="venue">The 15th International Symposium on Information and Communication Technology (SoICT 2026), Ho Chi Minh, Vietnam, 4–5 December 2026. <em>(Accepted for publication)</em>.</div><p class="publication-download"><a href="files/publications/00-evaluating-own-reference-conditioned-eeg-inference-in-a-privacy-aware-workplace-platform.pdf" download>[PDF]</a> <a href="files/bibtex/2026-01-evaluating-own-reference-conditioned-eeg-inference-in-a-privacy-aware-workplace-platform.bib" download>[BibTeX]</a></p></div></article>
+<article class="publication with-preview"><a class="paper-preview" href="images/publication-previews/paper-74891e228fe66a.webp" target="_blank" rel="noopener noreferrer" aria-label="View the first page of TouchTaste: A Wearable Haptic Interface for Crossmodal Taste Augmentation"><img src="images/publication-previews/paper-74891e228fe66a.webp" alt="First page of TouchTaste: A Wearable Haptic Interface for Crossmodal Taste Augmentation" width="768" height="994" loading="lazy" decoding="async"></a><div class="publication-content"><div class="publication-tags"><span class="publication-tag publication-tag--conference">Conference</span></div><h4>TouchTaste: A Wearable Haptic Interface for Crossmodal Taste Augmentation</h4><p class="authors">Anh-Tien Nguyen Cao, My Nguyen Huynh Thao, Pham Anh Khoi, and Chi Thanh Vi</p><div class="venue">The 15th International Symposium on Information and Communication Technology (SoICT 2026), Ho Chi Minh, Vietnam, 4–5 December 2026. <em>(Accepted for publication)</em>.</div><p class="publication-download"><a href="files/publications/01-touchtaste-a-wearable-haptic-interface-for-crossmodal-taste-augmentation.pdf" download>[PDF]</a> <a href="files/bibtex/2026-02-touchtaste-a-wearable-haptic-interface-for-crossmodal-taste-augmentation.bib" download>[BibTeX]</a></p></div></article>
+<article class="publication with-preview"><a class="paper-preview" href="images/publication-previews/paper-d5e5cc589341fd.webp" target="_blank" rel="noopener noreferrer" aria-label="View the first page of Viet MealFit: Design and Evaluation of an Integrated Meal and Exercise Planner for Vietnamese Users"><img src="images/publication-previews/paper-d5e5cc589341fd.webp" alt="First page of Viet MealFit: Design and Evaluation of an Integrated Meal and Exercise Planner for Vietnamese Users" width="768" height="994" loading="lazy" decoding="async"></a><div class="publication-content"><div class="publication-tags"><span class="publication-tag publication-tag--conference">Conference</span></div><h4>Viet MealFit: Design and Evaluation of an Integrated Meal and Exercise Planner for Vietnamese Users</h4><p class="authors">Nam Viet Hoang Nguyen, Tien Dat Ho, and Chi Thanh Vi</p><div class="venue">The 15th International Symposium on Information and Communication Technology (SoICT 2026), Ho Chi Minh, Vietnam, 4–5 December 2026. <em>(Accepted for publication)</em>.</div><p class="publication-download"><a href="files/publications/02-viet-mealfit-design-and-evaluation-of-an-integrated-meal-and-exercise-planner-for-vietnamese-users.pdf" download>[PDF]</a> <a href="files/bibtex/2026-03-viet-mealfit-design-and-evaluation-of-an-integrated-meal-and-exercise-planner-for-vietnamese-us.bib" download>[BibTeX]</a></p></div></article>
+
+<article class="publication with-preview"><a class="paper-preview" href="images/publication-previews/paper-a71f3196235c5f.webp" target="_blank" rel="noopener noreferrer" aria-label="View the first page of NeuraTriage: Quality-Gated No-Decision Interaction for Pre-Hospital EEG Triage Support"><img src="images/publication-previews/paper-a71f3196235c5f.webp" alt="First page of NeuraTriage: Quality-Gated No-Decision Interaction for Pre-Hospital EEG Triage Support" width="768" height="994" loading="lazy" decoding="async"></a><div class="publication-content"><div class="publication-tags"><span class="publication-tag publication-tag--conference">Conference</span></div>
+<div class="publication-heading">
+<h4><a href="https://doi.org/10.1145/3830397.3841900" target="_blank" rel="noopener noreferrer">NeuraTriage: Quality-Gated No-Decision Interaction for Pre-Hospital EEG Triage Support</a></h4>
+<div class="altmetric-embed" data-badge-type="donut" data-doi="10.1145/3830397.3841900" data-badge-popover="left" data-link-target="_blank" data-hide-no-mentions="true"></div>
+</div>
+<p class="authors">Le Xuan Que, Phuong Huynh Ngoc Truc, Quan Tran, Loan Nguyen, and Chi Thanh Vi</p>
+<div class="venue">Adjunct Proceedings of the 39th Annual ACM Symposium on User Interface Software and Technology (UIST Adjunct ’26). Detroit, MI, USA, November 2–5, 2026. ACM, 3 pages.</div>
+<p class="publication-download"><a href="files/publications/03-neuratriage-quality-gated-no-decision-interaction-for-pre-hospital-eeg-triage-support.pdf" download>[PDF]</a> <a href="files/bibtex/2026-04-neuratriage-quality-gated-no-decision-interaction-for-pre-hospital-eeg-triage-support.bib" download>[BibTeX]</a></p></div></article><article class="publication with-preview"><a class="paper-preview" href="images/publication-previews/paper-9be661d59ebe3e.webp" target="_blank" rel="noopener noreferrer" aria-label="View the first page of FOCUS+: Enhancing Sustained Attention Through Comparative Evaluation of Digital and Physical Interventions"><img src="images/publication-previews/paper-9be661d59ebe3e.webp" alt="First page of FOCUS+: Enhancing Sustained Attention Through Comparative Evaluation of Digital and Physical Interventions" width="768" height="1087" loading="lazy" decoding="async"></a><div class="publication-content"><div class="publication-tags"><span class="publication-tag publication-tag--conference">Conference</span><a class="publication-tag publication-rank publication-rank--b" href="https://portal.core.edu.au/conf-ranks/?by=acronym&amp;search=ACIIDS&amp;source=ICORE2026" target="_blank" rel="noopener noreferrer" title="CORE / ICORE 2026: ACIIDS, rank B; current venue ranking, not publication-year ranking">CORE B</a></div>
+<div class="publication-heading">
+<h4><a href="https://doi.org/10.1007/978-981-92-0263-8_26" target="_blank" rel="noopener noreferrer">FOCUS+: Enhancing Sustained Attention Through Comparative Evaluation of Digital and Physical Interventions</a></h4>
+<div class="altmetric-embed" data-badge-type="donut" data-doi="10.1007/978-981-92-0263-8_26" data-badge-popover="left" data-link-target="_blank" data-hide-no-mentions="true"></div>
+</div>
+<p class="authors">Trang Nguyen, Mckenna Kirk, Giang Ho, Thuy Duong Ta, Du Tran, and Chi Thanh Vi</p>
+<div class="venue">ACIIDS 2026. Communications in Computer and Information Science, vol. 2965, pp. 374–388. Springer Nature Singapore, 2026.</div>
+<p class="publication-download"><a href="files/publications/04-focus-enhancing-sustained-attention-through-comparative-evaluation-of-digital-and-physical-interventions.pdf" download>[PDF]</a> <a href="files/bibtex/2026-05-focus-enhancing-sustained-attention-through-comparative-evaluation-of-digital-and-physical-inte.bib" download>[BibTeX]</a></p></div></article><article class="publication with-preview"><a class="paper-preview" href="images/publication-previews/paper-f1ffcbaf397953.webp" target="_blank" rel="noopener noreferrer" aria-label="View the first page of BCG: A Game-Based Approach to Motor Imagery Adaptation and BCI Calibration"><img src="images/publication-previews/paper-f1ffcbaf397953.webp" alt="First page of BCG: A Game-Based Approach to Motor Imagery Adaptation and BCI Calibration" width="768" height="1087" loading="lazy" decoding="async"></a><div class="publication-content"><div class="publication-tags"><span class="publication-tag publication-tag--conference">Conference</span></div>
+<h4>BCG: A Game-Based Approach to Motor Imagery Adaptation and BCI Calibration</h4>
+<p class="authors">Dang Khoa Cao, Hoang Trang Nguyen, and Chi Thanh Vi</p>
+<div class="venue"><a href="https://bme.hcmiu.edu.vn/bme11/" target="_blank" rel="noopener noreferrer">11th International Conference in Vietnam on the Development of Biomedical Engineering</a> (BME11 2026), Nha Trang, Viet Nam, 29–31 July 2026. <em>(Accepted for publication)</em>.</div>
+<p class="publication-download"><a href="files/publications/05-bcg-a-game-based-approach-to-motor-imagery-adaptation-and-bci-calibration.pdf" download>[PDF]</a> <a href="files/bibtex/2026-06-bcg-a-game-based-approach-to-motor-imagery-adaptation-and-bci-calibration.bib" download>[BibTeX]</a></p></div></article><article class="publication with-preview"><a class="paper-preview" href="images/publication-previews/paper-9f8431f7bbb615.webp" target="_blank" rel="noopener noreferrer" aria-label="View the first page of SoulMate: Mitigating Context Overload in Agentic AI for Digital Mental Health Support via Dynamic Multi-Agent Routing"><img src="images/publication-previews/paper-9f8431f7bbb615.webp" alt="First page of SoulMate: Mitigating Context Overload in Agentic AI for Digital Mental Health Support via Dynamic Multi-Agent Routing" width="768" height="994" loading="lazy" decoding="async"></a><div class="publication-content"><div class="publication-tags"><span class="publication-tag publication-tag--conference">Conference</span></div>
+<h4>SoulMate: Mitigating Context Overload in Agentic AI for Digital Mental Health Support via Dynamic Multi-Agent Routing</h4>
+<p class="authors">Le Quoc Bao and Chi Thanh Vi</p>
+<div class="venue"><a href="https://bme.hcmiu.edu.vn/bme11/" target="_blank" rel="noopener noreferrer">11th International Conference in Vietnam on the Development of Biomedical Engineering</a> (BME11 2026), Nha Trang, Viet Nam, 29–31 July 2026. <em>(Accepted for publication)</em>.</div>
+<p class="publication-download"><a href="files/publications/06-soulmate-mitigating-context-overload-in-agentic-ai-for-digital-mental-health-support-via-dynamic-multi-agent-r.pdf" download>[PDF]</a> <a href="files/bibtex/2026-07-soulmate-mitigating-context-overload-in-agentic-ai-for-digital-mental-health-support-via-dynami.bib" download>[BibTeX]</a></p></div></article><article class="publication with-preview"><a class="paper-preview" href="images/publication-previews/paper-a75cef77764296.webp" target="_blank" rel="noopener noreferrer" aria-label="View the first page of Toward Real-Time Cognitive State Sensing in Everyday Work: A Lightweight CNN–Transformer for 4-Channel Wearable EEG"><img src="images/publication-previews/paper-a75cef77764296.webp" alt="First page of Toward Real-Time Cognitive State Sensing in Everyday Work: A Lightweight CNN–Transformer for 4-Channel Wearable EEG" width="768" height="1087" loading="lazy" decoding="async"></a><div class="publication-content"><div class="publication-tags"><span class="publication-tag publication-tag--conference">Conference</span></div>
+<h4>Toward Real-Time Cognitive State Sensing in Everyday Work: A Lightweight CNN–Transformer for 4-Channel Wearable EEG</h4>
+<p class="authors">Ngo Tran Tuan Phong, Nguyen Thi Hoang Trang, and Vi Chi Thanh</p>
+<div class="venue"><a href="https://bme.hcmiu.edu.vn/bme11/" target="_blank" rel="noopener noreferrer">11th International Conference in Vietnam on the Development of Biomedical Engineering</a> (BME11 2026), Nha Trang, Viet Nam, 29–31 July 2026. <em>(Accepted for publication)</em>.</div>
+<p class="publication-download"><a href="files/publications/07-toward-real-time-cognitive-state-sensing-in-everyday-work-a-lightweight-cnntransformer-for-4-channel-wearable-.pdf" download>[PDF]</a> <a href="files/bibtex/2026-08-toward-real-time-cognitive-state-sensing-in-everyday-work-a-lightweight-cnntransformer-for-4-ch.bib" download>[BibTeX]</a></p></div></article><article class="publication with-preview"><a class="paper-preview" href="images/publication-previews/paper-b5f07df517918a.webp" target="_blank" rel="noopener noreferrer" aria-label="View the first page of Beyond Interfaces: the Future of Edible Interactions"><img src="images/publication-previews/paper-b5f07df517918a.webp" alt="First page of Beyond Interfaces: the Future of Edible Interactions" width="768" height="994" loading="lazy" decoding="async"></a><div class="publication-content"><div class="publication-tags"><span class="publication-tag publication-tag--conference">Conference</span></div>
+<div class="publication-heading">
+<h4><a href="https://doi.org/10.1145/3802974.3807999" target="_blank" rel="noopener noreferrer">Beyond Interfaces: the Future of Edible Interactions</a></h4>
+<div class="altmetric-embed" data-badge-type="donut" data-doi="10.1145/3802974.3807999" data-badge-popover="left" data-link-target="_blank" data-hide-no-mentions="true"></div>
+</div>
+<p class="authors">Hongyue Wang, Jialin Deng, Yuchen Zheng, Ziqi Fang, Charles Spence, Ferran Altarriba Bertran, Koya Narumi, Lei Gao, Weijen Chen, Lining Yao, Mako Miyatake, Marianna Obrist, Homei Miyashita, Chi Thanh Vi, Oussama Metatla, and Florian ‘Floyd’ Mueller</p>
+<div class="venue">In Companion Proceedings of the Designing Interactive Systems Conference (DIS ’26). Association for Computing Machinery, New York, NY, USA.</div>
+<p class="publication-download"><a href="files/publications/08-beyond-interfaces-the-future-of-edible-interactions.pdf" download>[PDF]</a> <a href="files/bibtex/2026-09-beyond-interfaces-the-future-of-edible-interactions.bib" download>[BibTeX]</a></p></div></article>
+</div>
+<h3 id="publications-2025">2025</h3>
+<div class="publication-year">
+<article class="publication with-preview"><a class="paper-preview" href="images/publication-previews/paper-119629574040a9.webp" target="_blank" rel="noopener noreferrer" aria-label="View the first page of Fast and Lightweight CNN Model for EEG Person Identification on Constrained Hardware"><img src="images/publication-previews/paper-119629574040a9.webp" alt="First page of Fast and Lightweight CNN Model for EEG Person Identification on Constrained Hardware" width="768" height="1087" loading="lazy" decoding="async"></a><div class="publication-content"><div class="publication-tags"><span class="publication-tag publication-tag--conference">Conference</span></div>
+<h4>Fast and Lightweight CNN Model for EEG Person Identification on Constrained Hardware</h4>
+<p class="authors">Nguyen Huu Quoc Thai, Trang Hoang Nguyen, and Chi Thanh Vi</p>
+<div class="venue">In Proceedings of the International Symposium on Information and Communication Technology (SOICT 2025). Springer, 2025.</div>
+<p class="publication-download"><a href="files/publications/09-fast-and-lightweight-cnn-model-for-eeg-person-identification-on-constrained-hardware.pdf" download>[PDF]</a> <a href="files/bibtex/2025-10-fast-and-lightweight-cnn-model-for-eeg-person-identification-on-constrained-hardware.bib" download>[BibTeX]</a></p></div></article><article class="publication with-preview"><a class="paper-preview" href="images/publication-previews/paper-490cbad961fd8e.webp" target="_blank" rel="noopener noreferrer" aria-label="View the first page of A Mobile-Based Attendance System Using Bluetooth MAC Address Scanning"><img src="images/publication-previews/paper-490cbad961fd8e.webp" alt="First page of A Mobile-Based Attendance System Using Bluetooth MAC Address Scanning" width="768" height="1087" loading="lazy" decoding="async"></a><div class="publication-content"><div class="publication-tags"><span class="publication-tag publication-tag--conference">Conference</span></div>
+<h4>A Mobile-Based Attendance System Using Bluetooth MAC Address Scanning</h4>
+<p class="authors">Cat-Tuong Nguyen-Minh, Si-Thai Trang, and Chi-Thanh Vi</p>
+<div class="venue">In Proceedings of the International Symposium on Information and Communication Technology (SOICT 2025). Springer, 2025.</div>
+<p class="publication-download"><a href="files/publications/10-a-mobile-based-attendance-system-using-bluetooth-mac-address-scanning.pdf" download>[PDF]</a> <a href="files/bibtex/2025-11-a-mobile-based-attendance-system-using-bluetooth-mac-address-scanning.bib" download>[BibTeX]</a></p></div></article><article class="publication with-preview"><a class="paper-preview" href="images/publication-previews/paper-e64f8f9d6977ba.webp" target="_blank" rel="noopener noreferrer" aria-label="View the first page of Enhancing VR Drink Taste Believability using Olfactory Stimulation"><img src="images/publication-previews/paper-e64f8f9d6977ba.webp" alt="First page of Enhancing VR Drink Taste Believability using Olfactory Stimulation" width="768" height="1165" loading="lazy" decoding="async"></a><div class="publication-content"><div class="publication-tags"><span class="publication-tag publication-tag--conference">Conference</span></div>
+<h4>Enhancing VR Drink Taste Believability using Olfactory Stimulation</h4>
+<p class="authors">Phi-Vu Vo-Diep, Xuan-Uyen Nguyen-Vu, Chi-Thanh Vi, and Khanh-Duy Le</p>
+<div class="venue">In Proceedings of the International Symposium on Information and Communication Technology (SOICT 2025). Springer, 2025.</div>
+<p class="publication-download"><a href="files/publications/11-enhancing-vr-drink-taste-believability-using-olfactory-stimulation.pdf" download>[PDF]</a> <a href="files/bibtex/2025-12-enhancing-vr-drink-taste-believability-using-olfactory-stimulation.bib" download>[BibTeX]</a></p></div></article><article class="publication with-preview"><a class="paper-preview" href="images/publication-previews/paper-bc6795c524fff0.webp" target="_blank" rel="noopener noreferrer" aria-label="View the first page of FlavorSync: An Interactive Multisensory Platform for Flavorful Smell and Taste Experience"><img src="images/publication-previews/paper-bc6795c524fff0.webp" alt="First page of FlavorSync: An Interactive Multisensory Platform for Flavorful Smell and Taste Experience" width="768" height="994" loading="lazy" decoding="async"></a><div class="publication-content"><div class="publication-tags"><span class="publication-tag publication-tag--conference">Conference</span><a class="publication-tag publication-rank publication-rank--astar" href="https://portal.core.edu.au/conf-ranks/?by=acronym&amp;search=UIST&amp;source=ICORE2026" target="_blank" rel="noopener noreferrer" title="CORE / ICORE 2026: UIST, rank A*; current venue ranking, not publication-year ranking">CORE A*</a></div>
+<div class="publication-heading">
+<h4><a href="https://doi.org/10.1145/3746058.3758395" target="_blank" rel="noopener noreferrer">FlavorSync: An Interactive Multisensory Platform for Flavorful Smell and Taste Experience</a></h4>
+<div class="altmetric-embed" data-badge-type="donut" data-doi="10.1145/3746058.3758395" data-badge-popover="left" data-link-target="_blank" data-hide-no-mentions="true"></div>
+</div>
+<p class="authors">Trọng Nghĩa Dương, Nguyen Ha, Vo Hoai Bao, Hung Nguyen Minh, Nam Viet Hoang Nguyen, Tuan Huynh, and Chi Thanh Vi</p>
+<div class="venue">Proceedings of the 38th Annual ACM Symposium on User Interface Software and Technology (UIST '25). Association for Computing Machinery, New York, NY, USA.</div>
+<p class="publication-download"><a href="files/publications/12-flavorsync-an-interactive-multisensory-platform-for-flavorful-smell-and-taste-experience.pdf" download>[PDF]</a> <a href="files/bibtex/2025-13-flavorsync-an-interactive-multisensory-platform-for-flavorful-smell-and-taste-experience.bib" download>[BibTeX]</a></p></div></article><article class="publication with-preview"><a class="paper-preview" href="images/publication-previews/paper-e78600db0efc6d.webp" target="_blank" rel="noopener noreferrer" aria-label="View the first page of Mind Sparks: Detecting Aha Moments for Personalized Learning with EEG"><img src="images/publication-previews/paper-e78600db0efc6d.webp" alt="First page of Mind Sparks: Detecting Aha Moments for Personalized Learning with EEG" width="768" height="1087" loading="lazy" decoding="async"></a><div class="publication-content"><div class="publication-tags"><span class="publication-tag publication-tag--conference">Conference</span><a class="publication-tag publication-rank publication-rank--b" href="https://portal.core.edu.au/conf-ranks/?by=acronym&amp;search=ICCCI&amp;source=ICORE2026" target="_blank" rel="noopener noreferrer" title="CORE / ICORE 2026: ICCCI, rank B; current venue ranking, not publication-year ranking">CORE B</a></div>
+<div class="publication-heading">
+<h4><a href="https://doi.org/10.1007/978-3-032-10202-7_20" target="_blank" rel="noopener noreferrer">Mind Sparks: Detecting Aha Moments for Personalized Learning with EEG</a></h4>
+<div class="altmetric-embed" data-badge-type="donut" data-doi="10.1007/978-3-032-10202-7_20" data-badge-popover="left" data-link-target="_blank" data-hide-no-mentions="true"></div>
+</div>
+<p class="authors">Thuy Ho, Thinh Chau, Tan Tran, and Chi Thanh Vi</p>
+<div class="venue">In Nguyen, N.T. et al. (Eds.), Computational Collective Intelligence. ICCCI 2025. Communications in Computer and Information Science, vol 2747. Springer, Cham, pp. 292–307.</div>
+<p class="publication-download"><a href="files/publications/13-mind-sparks-detecting-aha-moments-for-personalized-learning-with-eeg.pdf" download>[PDF]</a> <a href="files/bibtex/2025-14-mind-sparks-detecting-aha-moments-for-personalized-learning-with-eeg.bib" download>[BibTeX]</a></p></div></article><article class="publication with-preview"><a class="paper-preview" href="images/publication-previews/paper-d61799bbd32626.webp" target="_blank" rel="noopener noreferrer" aria-label="View the first page of It’s Yummy: Real-Time Detection and Recognition of Vietnamese Dishes"><img src="images/publication-previews/paper-d61799bbd32626.webp" alt="First page of It’s Yummy: Real-Time Detection and Recognition of Vietnamese Dishes" width="768" height="1098" loading="lazy" decoding="async"></a><div class="publication-content"><div class="publication-tags"><span class="publication-tag publication-tag--chapter">Book chapter</span></div>
+<div class="publication-heading">
+<h4><a href="https://doi.org/10.4018/979-8-3373-0462-5.ch001" target="_blank" rel="noopener noreferrer"> It’s Yummy: Real-Time Detection and Recognition of Vietnamese Dishes</a></h4>
+<div class="altmetric-embed" data-badge-type="donut" data-doi="10.4018/979-8-3373-0462-5.ch001" data-badge-popover="left" data-link-target="_blank" data-hide-no-mentions="true"></div>
+</div>
+<p class="authors">Nam Viet Hoang Nguyen &amp; Chi Thanh Vi</p>
+<div class="venue">In In A. Bijalwan (Ed.), Navigating Computing Challenges for a Sustainable World (pp. 1-16). IGI Global Scientific Publishing. ISBN: 979-8-3373-0462-5. 2025</div>
+<p class="publication-download"><a href="files/publications/14-its-yummy-real-time-detection-and-recognition-of-vietnamese-dishes.pdf" download>[PDF]</a> <a href="files/bibtex/2025-15-its-yummy-real-time-detection-and-recognition-of-vietnamese-dishes.bib" download>[BibTeX]</a></p></div></article><article class="publication with-preview"><a class="paper-preview" href="images/publication-previews/paper-238986dd7b40d4.webp" target="_blank" rel="noopener noreferrer" aria-label="View the first page of Tactile Communication on the Palm: A Study of Sensory Perception and Signal Design"><img src="images/publication-previews/paper-238986dd7b40d4.webp" alt="First page of Tactile Communication on the Palm: A Study of Sensory Perception and Signal Design" width="768" height="994" loading="lazy" decoding="async"></a><div class="publication-content"><div class="publication-tags"><span class="publication-tag publication-tag--conference">Conference</span><a class="publication-tag publication-rank publication-rank--astar" href="https://portal.core.edu.au/conf-ranks/?by=acronym&amp;search=CHI&amp;source=ICORE2026" target="_blank" rel="noopener noreferrer" title="CORE / ICORE 2026: CHI, rank A*; current venue ranking, not publication-year ranking">CORE A*</a></div>
+<div class="publication-heading">
+<h4><a href="https://doi.org/10.1145/3706599.3720119" target="_blank" rel="noopener noreferrer"> Tactile Communication on the Palm: A Study of Sensory Perception and Signal Design</a></h4>
+<div class="altmetric-embed" data-badge-type="donut" data-doi="10.1145/3706599.3720119" data-badge-popover="left" data-link-target="_blank" data-hide-no-mentions="true"></div>
+</div>
+<p class="authors">My Huynh Thao Nguyen, Nguyen Nam Anh Dang, Nguyen Binh Nguyen Le, Thinh Chau, Tan Le, and Chi Thanh Vi</p>
+<div class="venue">In Proceedings of the Extended Abstracts of the CHI Conference on Human Factors in Computing Systems (CHI EA '25). Association for Computing Machinery, New York, NY, USA, Article 501, 1–7.</div>
+<p class="publication-download"><a href="files/publications/15-tactile-communication-on-the-palm-a-study-of-sensory-perception-and-signal-design.pdf" download>[PDF]</a> <a href="files/bibtex/2025-16-tactile-communication-on-the-palm-a-study-of-sensory-perception-and-signal-design.bib" download>[BibTeX]</a></p></div></article>
+</div>
+<h3 id="publications-2024">2024</h3>
+<div class="publication-year">
+<article class="publication with-preview"><a class="paper-preview" href="images/publication-previews/paper-db69cf468d129d.webp" target="_blank" rel="noopener noreferrer" aria-label="View the first page of Unveiling Mental Health States through Multi-modal Al Integration with EEG Signals: A Systematic Review"><img src="images/publication-previews/paper-db69cf468d129d.webp" alt="First page of Unveiling Mental Health States through Multi-modal Al Integration with EEG Signals: A Systematic Review" width="768" height="1165" loading="lazy" decoding="async"></a><div class="publication-content"><div class="publication-tags"><span class="publication-tag publication-tag--conference">Conference</span></div>
+<h4> Unveiling Mental Health States through Multi-modal Al Integration with EEG Signals: A Systematic Review</h4>
+<p class="authors">Nhan Dang, Xuan Tran, An Mai, Chi Thanh Vi</p>
+<div class="venue">10th International Conference on the Development of Biomedical Engineering in Vietnam. IFMBE Proceedings, Springer Cham. 978-3-031-90196-6. 2024</div>
+<p class="publication-download"><a href="files/publications/16-unveiling-mental-health-states-through-multi-modal-al-integration-with-eeg-signals-a-systematic-review.pdf" download>[PDF]</a> <a href="files/bibtex/2024-17-unveiling-mental-health-states-through-multi-modal-al-integration-with-eeg-signals-a-systematic.bib" download>[BibTeX]</a></p></div></article><article class="publication with-preview"><a class="paper-preview" href="images/publication-previews/paper-fe0d77bc971ed9.webp" target="_blank" rel="noopener noreferrer" aria-label="View the first page of Now I Know What I Am Eating: Real-Time Tracking and Nutritional Insights Using VietFood67 to Enhance User Experience"><img src="images/publication-previews/paper-fe0d77bc971ed9.webp" alt="First page of Now I Know What I Am Eating: Real-Time Tracking and Nutritional Insights Using VietFood67 to Enhance User Experience" width="768" height="1087" loading="lazy" decoding="async"></a><div class="publication-content"><div class="publication-tags"><span class="publication-tag publication-tag--conference">Conference</span></div>
+<div class="publication-heading">
+<h4><a href="https://doi.org/10.1007/978-981-96-4288-5_35" target="_blank" rel="noopener noreferrer"> Now I Know What I Am Eating: Real-Time Tracking and Nutritional Insights Using VietFood67 to Enhance User Experience</a></h4>
+<div class="altmetric-embed" data-badge-type="donut" data-doi="10.1007/978-981-96-4288-5_35" data-badge-popover="left" data-link-target="_blank" data-hide-no-mentions="true"></div>
+</div>
+<p class="authors">Viet Hoang Nam Nguyen, Bao Tu Tran, Minh Vu Ton That &amp; Chi Thanh Vi</p>
+<div class="venue">Information and Communication Technology. SOICT 2024. Communications in Computer and Information Science, vol 2352. Springer, Singapore. 2024</div>
+<p class="publication-download"><a href="files/publications/17-now-i-know-what-i-am-eating-real-time-tracking-and-nutritional-insights-using-vietfood67-to-enhance-user-exper.pdf" download>[PDF]</a> <a href="files/bibtex/2024-18-now-i-know-what-i-am-eating-real-time-tracking-and-nutritional-insights-using-vietfood67-to-enh.bib" download>[BibTeX]</a></p></div></article><article class="publication with-preview"><a class="paper-preview" href="images/publication-previews/paper-25bac52a8cbb84.webp" target="_blank" rel="noopener noreferrer" aria-label="View the first page of Meal-Plan App: Personalized Meal Plans Based on Unique Needs"><img src="images/publication-previews/paper-25bac52a8cbb84.webp" alt="First page of Meal-Plan App: Personalized Meal Plans Based on Unique Needs" width="768" height="1087" loading="lazy" decoding="async"></a><div class="publication-content"><div class="publication-tags"><span class="publication-tag publication-tag--conference">Conference</span></div>
+<div class="publication-heading">
+<h4><a href="https://doi.org/10.1007/978-981-96-4288-5_37" target="_blank" rel="noopener noreferrer"> Meal-Plan App: Personalized Meal Plans Based on Unique Needs</a></h4>
+<div class="altmetric-embed" data-badge-type="donut" data-doi="10.1007/978-981-96-4288-5_37" data-badge-popover="left" data-link-target="_blank" data-hide-no-mentions="true"></div>
+</div>
+<p class="authors">Song Huy Nguyen &amp; Chi Thanh Vi</p>
+<div class="venue">Information and Communication Technology. SOICT 2024. Communications in Computer and Information Science, vol 2352. Springer, Singapore. 2024</div>
+<p class="publication-download"><a href="files/publications/18-meal-plan-app-personalized-meal-plans-based-on-unique-needs.pdf" download>[PDF]</a> <a href="files/bibtex/2024-19-meal-plan-app-personalized-meal-plans-based-on-unique-needs.bib" download>[BibTeX]</a></p></div></article>
+</div>
+<h3 id="publications-2023">2023</h3>
+<div class="publication-year">
+<article class="publication with-preview"><a class="paper-preview" href="images/publication-previews/paper-0d485b7b51c08d.webp" target="_blank" rel="noopener noreferrer" aria-label="View the first page of Smell &amp; Taste-based Interactions enabled through Advances in Digital Technology."><img src="images/publication-previews/paper-0d485b7b51c08d.webp" alt="First page of Smell &amp; Taste-based Interactions enabled through Advances in Digital Technology." width="768" height="1087" loading="lazy" decoding="async"></a><div class="publication-content"><div class="publication-tags"><span class="publication-tag publication-tag--chapter">Book chapter</span></div>
+<div class="publication-heading">
+<h4><a href="https://doi.org/10.1007/978-3-319-27648-9_16-1" target="_blank" rel="noopener noreferrer">Smell &amp; Taste-based Interactions enabled through Advances in Digital Technology.</a></h4>
+<div class="altmetric-embed" data-badge-type="donut" data-doi="10.1007/978-3-319-27648-9_16-1" data-badge-popover="left" data-link-target="_blank" data-hide-no-mentions="true"></div>
+</div>
+<p class="authors">Patricia Cornelio Martinez, Chi Thanh Vi, Giada Brianza, Emmanuela Maggioni, Marianna Obrist</p>
+<div class="venue">Handbook of Human-Computer Interaction. Springer Nature.<br>
+				2023</div>
+<p class="publication-download"><a href="files/publications/19-smell-taste-based-interactions-enabled-through-advances-in-digital-technology.pdf" download>[PDF]</a> <a href="files/bibtex/2023-20-smell-taste-based-interactions-enabled-through-advances-in-digital-technology.bib" download>[BibTeX]</a></p></div></article><article class="publication with-preview"><a class="paper-preview" href="images/publication-previews/paper-7510364c1c0403.webp" target="_blank" rel="noopener noreferrer" aria-label="View the first page of “Sweet: I did it”! Measuring the sense of agency in gustatory interfaces."><img src="images/publication-previews/paper-7510364c1c0403.webp" alt="First page of “Sweet: I did it”! Measuring the sense of agency in gustatory interfaces." width="768" height="1087" loading="lazy" decoding="async"></a><div class="publication-content"><div class="publication-tags"><span class="publication-tag publication-tag--journal">Journal</span><a class="publication-tag publication-rank publication-rank--q2" href="https://www.scimagojr.com/journalsearch.php?q=21101062832&amp;tip=sid" target="_blank" rel="noopener noreferrer" title="SCImago 2025: best subject-category quartile Q2; current venue ranking, not publication-year ranking">SJR Q2</a></div>
+<div class="publication-heading">
+<h4><a href="https://doi.org/10.3389/fcomp.2023.1128229" target="_blank" rel="noopener noreferrer">“Sweet: I did it”! Measuring the sense of agency in gustatory interfaces.</a></h4>
+<div class="altmetric-embed" data-badge-type="donut" data-doi="10.3389/fcomp.2023.1128229" data-badge-popover="left" data-link-target="_blank" data-hide-no-mentions="true"></div>
+</div>
+<p class="authors">Chi Thanh Vi, Patricia Cornelio, Marianna Obrist, Martin Richard Yeomans</p>
+<div class="venue">Frontiers in Computer Science.<br>
+				12 May 2023</div>
+<p class="publication-download"><a href="files/publications/20-sweet-i-did-it-measuring-the-sense-of-agency-in-gustatory-interfaces.pdf" download>[PDF]</a> <a href="files/bibtex/2023-21-sweet-i-did-it-measuring-the-sense-of-agency-in-gustatory-interfaces.bib" download>[BibTeX]</a></p></div></article><article class="publication with-preview"><a class="paper-preview" href="images/publication-previews/paper-f18d5af32d8f74.webp" target="_blank" rel="noopener noreferrer" aria-label="View the first page of Phenotypic differences in taste hedonics: the effects of sweet liking."><img src="images/publication-previews/paper-f18d5af32d8f74.webp" alt="First page of Phenotypic differences in taste hedonics: the effects of sweet liking." width="768" height="1024" loading="lazy" decoding="async"></a><div class="publication-content"><div class="publication-tags"><span class="publication-tag publication-tag--journal">Journal</span><a class="publication-tag publication-rank publication-rank--q1" href="https://www.scimagojr.com/journalsearch.php?q=23161&amp;tip=sid" target="_blank" rel="noopener noreferrer" title="SCImago 2025: best subject-category quartile Q1; current venue ranking, not publication-year ranking">SJR Q1</a></div>
+<div class="publication-heading">
+<h4><a href="https://doi.org/10.1016/j.foodqual.2023.104845" target="_blank" rel="noopener noreferrer">Phenotypic differences in taste hedonics: the effects of sweet liking.</a></h4>
+<div class="altmetric-embed" data-badge-type="donut" data-doi="10.1016/j.foodqual.2023.104845" data-badge-popover="left" data-link-target="_blank" data-hide-no-mentions="true"></div>
+</div>
+<p class="authors">Rhiannon Mae Armitage, Vasiliki Iatridi, Chi Thanh Vi, Martin Richard Yeomans</p>
+<div class="venue">Food Quality and Preference.<br>
+				12 March 2023, 104845</div>
+<p class="publication-download"><a href="files/publications/21-phenotypic-differences-in-taste-hedonics-the-effects-of-sweet-liking.pdf" download>[PDF]</a> <a href="files/bibtex/2023-22-phenotypic-differences-in-taste-hedonics-the-effects-of-sweet-liking.bib" download>[BibTeX]</a></p></div></article>
+</div>
+<h3 id="publications-2022">2022</h3>
+<div class="publication-year">
+<article class="publication with-preview"><a class="paper-preview" href="images/publication-previews/paper-bd8a9fdf863898.webp" target="_blank" rel="noopener noreferrer" aria-label="View the first page of Evaluating the sense of agency for taste in moderate sweet likers."><img src="images/publication-previews/paper-bd8a9fdf863898.webp" alt="First page of Evaluating the sense of agency for taste in moderate sweet likers." width="768" height="1024" loading="lazy" decoding="async"></a><div class="publication-content"><div class="publication-tags"><span class="publication-tag publication-tag--journal">Journal</span><a class="publication-tag publication-rank publication-rank--q1" href="https://www.scimagojr.com/journalsearch.php?q=29994&amp;tip=sid" target="_blank" rel="noopener noreferrer" title="SCImago 2025: best subject-category quartile Q1; current venue ranking, not publication-year ranking">SJR Q1</a></div>
+<div class="publication-heading">
+<h4><a href="https://doi.org/10.1016/j.appet.2022.106238" target="_blank" rel="noopener noreferrer">Evaluating the sense of agency for taste in moderate sweet likers.</a></h4>
+<div class="altmetric-embed" data-badge-type="donut" data-doi="10.1016/j.appet.2022.106238" data-badge-popover="left" data-link-target="_blank" data-hide-no-mentions="true"></div>
+</div>
+<p class="authors">Chi Vi, Patricia Cornelio, Marianna Obrist, Martin Yeomans</p>
+<div class="venue">Appetite.<br>
+				Volume 179, 2022, 106238</div>
+<p class="publication-download"><a href="files/publications/22-evaluating-the-sense-of-agency-for-taste-in-moderate-sweet-likers.pdf" download>[PDF]</a> <a href="files/bibtex/2022-23-evaluating-the-sense-of-agency-for-taste-in-moderate-sweet-likers.bib" download>[BibTeX]</a></p></div></article><article class="publication with-preview"><a class="paper-preview" href="images/publication-previews/paper-0ebadaa7140c2d.webp" target="_blank" rel="noopener noreferrer" aria-label="View the first page of Re-evaluating how sweet-liking and PROP-tasting are related."><img src="images/publication-previews/paper-0ebadaa7140c2d.webp" alt="First page of Re-evaluating how sweet-liking and PROP-tasting are related." width="768" height="1024" loading="lazy" decoding="async"></a><div class="publication-content"><div class="publication-tags"><span class="publication-tag publication-tag--journal">Journal</span><a class="publication-tag publication-rank publication-rank--q2" href="https://www.scimagojr.com/journalsearch.php?q=24007&amp;tip=sid" target="_blank" rel="noopener noreferrer" title="SCImago 2025: best subject-category quartile Q2; current venue ranking, not publication-year ranking">SJR Q2</a></div>
+<div class="publication-heading">
+<h4><a href="https://doi.org/10.1016/j.physbeh.2022.113702" target="_blank" rel="noopener noreferrer">Re-evaluating how sweet-liking and PROP-tasting are related.</a></h4>
+<div class="altmetric-embed" data-badge-type="donut" data-doi="10.1016/j.physbeh.2022.113702" data-badge-popover="left" data-link-target="_blank" data-hide-no-mentions="true"></div>
+</div>
+<p class="authors">Martin R Yeomans, Chi Vi, Narmeen Mohammed, Rhiannon M Armitage</p>
+<div class="venue">Physiology &amp; Behavior.<br>
+				Volume 246, 15 March 2022, 113702</div>
+<p class="publication-download"><a href="files/publications/23-re-evaluating-how-sweet-liking-and-prop-tasting-are-related.pdf" download>[PDF]</a> <a href="files/bibtex/2022-24-re-evaluating-how-sweet-liking-and-prop-tasting-are-related.bib" download>[BibTeX]</a></p></div></article><article class="publication with-preview"><a class="paper-preview" href="images/publication-previews/paper-e080ebe7d85206.webp" target="_blank" rel="noopener noreferrer" aria-label="View the first page of Exploring phenotypic differences in the remembered experience of odours: the effects of sweet liking."><img src="images/publication-previews/paper-e080ebe7d85206.webp" alt="First page of Exploring phenotypic differences in the remembered experience of odours: the effects of sweet liking." width="768" height="1024" loading="lazy" decoding="async"></a><div class="publication-content"><div class="publication-tags"><span class="publication-tag publication-tag--journal">Journal</span><a class="publication-tag publication-rank publication-rank--q1" href="https://www.scimagojr.com/journalsearch.php?q=29994&amp;tip=sid" target="_blank" rel="noopener noreferrer" title="SCImago 2025: best subject-category quartile Q1; current venue ranking, not publication-year ranking">SJR Q1</a></div>
+<div class="publication-heading">
+<h4><a href="https://doi.org/10.1016/j.appet.2021.105566" target="_blank" rel="noopener noreferrer">Exploring phenotypic differences in the remembered experience of odours: the effects of sweet liking.</a></h4>
+<div class="altmetric-embed" data-badge-type="donut" data-doi="10.1016/j.appet.2021.105566" data-badge-popover="left" data-link-target="_blank" data-hide-no-mentions="true"></div>
+</div>
+<p class="authors">Rhiannon M. Armitage, Chi Vi, Martin R. Yeomans</p>
+<div class="venue">Appetite.<br>
+				Volume 169, 2022, 105566</div>
+<p class="publication-download"><a href="files/publications/24-exploring-phenotypic-differences-in-the-remembered-experience-of-odours-the-effects-of-sweet-liking.pdf" download>[PDF]</a> <a href="files/bibtex/2022-25-exploring-phenotypic-differences-in-the-remembered-experience-of-odours-the-effects-of-sweet-li.bib" download>[BibTeX]</a></p></div></article><article class="publication with-preview"><a class="paper-preview" href="images/publication-previews/paper-fe66b8d667b615.webp" target="_blank" rel="noopener noreferrer" aria-label="View the first page of Exploring the effect of taste on sense of agency and predictions from eating behaviour."><img src="images/publication-previews/paper-fe66b8d667b615.webp" alt="First page of Exploring the effect of taste on sense of agency and predictions from eating behaviour." width="768" height="1024" loading="lazy" decoding="async"></a><div class="publication-content"><div class="publication-tags"><span class="publication-tag publication-tag--journal">Journal</span><a class="publication-tag publication-rank publication-rank--q1" href="https://www.scimagojr.com/journalsearch.php?q=29994&amp;tip=sid" target="_blank" rel="noopener noreferrer" title="SCImago 2025: best subject-category quartile Q1; current venue ranking, not publication-year ranking">SJR Q1</a></div>
+<div class="publication-heading">
+<h4><a href="https://doi.org/10.1016/j.appet.2021.105527" target="_blank" rel="noopener noreferrer">Exploring the effect of taste on sense of agency and predictions from eating behaviour.</a></h4>
+<div class="altmetric-embed" data-badge-type="donut" data-doi="10.1016/j.appet.2021.105527" data-badge-popover="left" data-link-target="_blank" data-hide-no-mentions="true"></div>
+</div>
+<p class="authors">Chi Thanh Vi, Lydia Henke, Patricia Cornelio Matinez, Marianna Obrist, Martin Yeomans</p>
+<div class="venue">Appetite.<br>
+				Volume 169, 2022, 105527</div>
+<p class="publication-download"><a href="files/publications/25-exploring-the-effect-of-taste-on-sense-of-agency-and-predictions-from-eating-behaviour.pdf" download>[PDF]</a> <a href="files/bibtex/2022-26-exploring-the-effect-of-taste-on-sense-of-agency-and-predictions-from-eating-behaviour.bib" download>[BibTeX]</a></p></div></article>
+</div>
+<h3 id="publications-2021">2021</h3>
+<div class="publication-year">
+<article class="publication with-preview"><a class="paper-preview" href="images/publication-previews/paper-36bbee3ffdc233.webp" target="_blank" rel="noopener noreferrer" aria-label="View the first page of Visual cues associated with sweet taste increase short-term eating and grab attention in healthy volunteers."><img src="images/publication-previews/paper-36bbee3ffdc233.webp" alt="First page of Visual cues associated with sweet taste increase short-term eating and grab attention in healthy volunteers." width="768" height="1024" loading="lazy" decoding="async"></a><div class="publication-content"><div class="publication-tags"><span class="publication-tag publication-tag--journal">Journal</span><a class="publication-tag publication-rank publication-rank--q2" href="https://www.scimagojr.com/journalsearch.php?q=24007&amp;tip=sid" target="_blank" rel="noopener noreferrer" title="SCImago 2025: best subject-category quartile Q2; current venue ranking, not publication-year ranking">SJR Q2</a></div>
+<div class="publication-heading">
+<h4><a href="https://doi.org/10.1016/j.physbeh.2021.113600" target="_blank" rel="noopener noreferrer">Visual cues associated with sweet taste increase short-term eating and grab attention in healthy volunteers.</a></h4>
+<div class="altmetric-embed" data-badge-type="donut" data-doi="10.1016/j.physbeh.2021.113600" data-badge-popover="left" data-link-target="_blank" data-hide-no-mentions="true"></div>
+</div>
+<p class="authors">Martin R Yeomans, Thomas Ridley-Siegert, Chi Vi, Hans S.Crombag</p>
+<div class="venue">Physiology &amp; Behavior.<br>
+				Volume 241, 1 November 2021, 113600</div>
+<p class="publication-download"><a href="files/publications/26-visual-cues-associated-with-sweet-taste-increase-short-term-eating-and-grab-attention-in-healthy-volunteers.pdf" download>[PDF]</a> <a href="files/bibtex/2021-27-visual-cues-associated-with-sweet-taste-increase-short-term-eating-and-grab-attention-in-health.bib" download>[BibTeX]</a></p></div></article><article class="publication with-preview"><a class="paper-preview" href="images/publication-previews/paper-910f08a2f8f7ed.webp" target="_blank" rel="noopener noreferrer" aria-label="View the first page of DSP Basics"><img src="images/publication-previews/paper-910f08a2f8f7ed.webp" alt="First page of DSP Basics" width="768" height="994" loading="lazy" decoding="async"></a><div class="publication-content"><div class="publication-tags"><span class="publication-tag publication-tag--chapter">Book chapter</span></div>
+<div class="publication-heading">
+<h4><a href="https://doi.org/10.1145/3447404.3447412" target="_blank" rel="noopener noreferrer">DSP Basics</a></h4>
+<div class="altmetric-embed" data-badge-type="donut" data-doi="10.1145/3447404.3447412" data-badge-popover="left" data-link-target="_blank" data-hide-no-mentions="true"></div>
+</div>
+<p class="authors">Jason Alexander and Chi Thanh Vi</p>
+<div class="venue">Intelligent Computing for Interactive System Design: Statistics, Digital Signal Processing, and Machine Learning in Practice (page 105-139).<br>
+				Association for Computing Machinery. New York, NY, USA</div>
+<p class="publication-download"><a href="files/publications/27-dsp-basics.pdf" download>[PDF]</a> <a href="files/bibtex/2021-28-dsp-basics.bib" download>[BibTeX]</a></p></div></article>
+</div>
+<h3 id="publications-2020">2020</h3>
+<div class="publication-year">
+<article class="publication with-preview"><a class="paper-preview" href="images/publication-previews/paper-6a2ee08e065cab.webp" target="_blank" rel="noopener noreferrer" aria-label="View the first page of Eating Like an Astronaut: How Children Are Willing to Eat “Flying” Food Using Acoustic Levitation."><img src="images/publication-previews/paper-6a2ee08e065cab.webp" alt="First page of Eating Like an Astronaut: How Children Are Willing to Eat “Flying” Food Using Acoustic Levitation." width="768" height="994" loading="lazy" decoding="async"></a><div class="publication-content"><div class="publication-tags"><span class="publication-tag publication-tag--conference">Conference</span></div>
+<div class="publication-heading">
+<h4><a href="https://doi.org/10.1145/3395035.3425655" target="_blank" rel="noopener noreferrer">Eating Like an Astronaut: How Children Are Willing to Eat “Flying” Food Using Acoustic Levitation.</a></h4>
+<div class="altmetric-embed" data-badge-type="donut" data-doi="10.1145/3395035.3425655" data-badge-popover="left" data-link-target="_blank" data-hide-no-mentions="true"></div>
+</div>
+<p class="authors">Chi Thanh Vi, Asier Marzo, Dmitrijs Dmitrenko, Martin Yeomans, and Marianna Obrist</p>
+<div class="venue">MHFI'20 October 25–29, 2020, Virtual event, Netherlands.<br>
+				Companion Publication of the 2020 International Conference on Multimodal Interaction (ICMI ’20 Companion)</div>
+<p class="publication-download"><a href="files/publications/28-eating-like-an-astronaut-how-children-are-willing-to-eat-flying-food-using-acoustic-levitation.pdf" download>[PDF]</a> <a href="files/bibtex/2020-29-eating-like-an-astronaut-how-children-are-willing-to-eat-flying-food-using-acoustic-levitation.bib" download>[BibTeX]</a></p></div></article><article class="publication with-preview"><a class="paper-preview" href="images/publication-previews/paper-cb16ba720a4167.webp" target="_blank" rel="noopener noreferrer" aria-label="View the first page of Understanding sweet-liker phenotypes: exploring habitual intake of western diet, impulsitivity and childhood eating experience."><img src="images/publication-previews/paper-cb16ba720a4167.webp" alt="First page of Understanding sweet-liker phenotypes: exploring habitual intake of western diet, impulsitivity and childhood eating experience." width="768" height="1024" loading="lazy" decoding="async"></a><div class="publication-content"><div class="publication-tags"><span class="publication-tag publication-tag--journal">Journal</span><a class="publication-tag publication-rank publication-rank--q1" href="https://www.scimagojr.com/journalsearch.php?q=29994&amp;tip=sid" target="_blank" rel="noopener noreferrer" title="SCImago 2025: best subject-category quartile Q1; current venue ranking, not publication-year ranking">SJR Q1</a></div>
+<div class="publication-heading">
+<h4><a href="https://doi.org/10.1016/j.appet.2020.104939" target="_blank" rel="noopener noreferrer">Understanding sweet-liker phenotypes: exploring habitual intake of western diet, impulsitivity and childhood eating experience.</a></h4>
+<div class="altmetric-embed" data-badge-type="donut" data-doi="10.1016/j.appet.2020.104939" data-badge-popover="left" data-link-target="_blank" data-hide-no-mentions="true"></div>
+</div>
+<p class="authors">Rhiannon Armitage, Chi Vi, Vasiliki Iatridi, Martin R. Yeomans.</p>
+<div class="venue">Appetite 157 (2020) 104939</div>
+<p class="publication-download"><a href="files/publications/29-understanding-sweet-liker-phenotypes-exploring-habitual-intake-of-western-diet-impulsitivity-and-childhood-eat.pdf" download>[PDF]</a> <a href="files/bibtex/2020-30-understanding-sweet-liker-phenotypes-exploring-habitual-intake-of-western-diet-impulsitivity-an.bib" download>[BibTeX]</a></p></div></article><article class="publication with-preview"><a class="paper-preview" href="images/publication-previews/paper-missing-31-2026.webp" target="_blank" rel="noopener noreferrer" aria-label="View the first page of Understanding sweet-liker phenotypes: strong liking for sweetness is associated with higher reward sensitivity but lower adiposity."><img src="images/publication-previews/paper-missing-31-2026.webp" alt="First page of Understanding sweet-liker phenotypes: strong liking for sweetness is associated with higher reward sensitivity but lower adiposity." width="768" height="576" loading="lazy" decoding="async"></a><div class="publication-content"><div class="publication-tags"><span class="publication-tag publication-tag--conference">Conference</span></div><h4>Understanding sweet-liker phenotypes: strong liking for sweetness is associated with higher reward sensitivity but lower adiposity.</h4>
+<p class="authors">Martin Yeomans, Vasiliki Iatridi, Rhiannon Armitage, Chi Thanh Vi</p>
+<div class="venue">International Symposium on Olfaction and Taste (ISOT) 2020</div><p class="publication-download"><a href="files/publications/2020-isot-sweet-liking-poster.pdf" download>[PDF]</a> <a href="files/bibtex/2020-31-understanding-sweet-liker-phenotypes-strong-liking-for-sweetness-is-associated-with-higher-rewa.bib" download>[BibTeX]</a></p></div></article><article class="publication with-preview"><a class="paper-preview" href="images/publication-previews/paper-missing-32-2026.webp" target="_blank" rel="noopener noreferrer" aria-label="View the first page of Multisensory Integration in Levitating Food and the Effect of Vision and Smell on Flavour Perception."><img src="images/publication-previews/paper-missing-32-2026.webp" alt="First page of Multisensory Integration in Levitating Food and the Effect of Vision and Smell on Flavour Perception." width="768" height="544" loading="lazy" decoding="async"></a><div class="publication-content"><div class="publication-tags"><span class="publication-tag publication-tag--conference">Conference</span></div><h4>Multisensory Integration in Levitating Food and the Effect of Vision and Smell on Flavour Perception.</h4>
+<p class="authors">Chi Thanh Vi, Asier Marzo, Gianluca Memoli, Emanuela Maggioni, Damien Ablart, Martin Yeomans, Marianna Obrist</p>
+<div class="venue">International Symposium on Olfaction and Taste (ISOT) 2020</div><p class="publication-download"><a href="files/publications/2020-isot-levisense-poster.pdf" download>[PDF]</a> <a href="files/bibtex/2020-32-multisensory-integration-in-levitating-food-and-the-effect-of-vision-and-smell-on-flavour-perce.bib" download>[BibTeX]</a></p></div></article><article class="publication with-preview"><a class="paper-preview" href="images/publication-previews/paper-2a8e5ad4f0ac9a.webp" target="_blank" rel="noopener noreferrer" aria-label="View the first page of Ingested but not perceived: Response to satiety cues disrupted by perceptual load"><img src="images/publication-previews/paper-2a8e5ad4f0ac9a.webp" alt="First page of Ingested but not perceived: Response to satiety cues disrupted by perceptual load" width="768" height="1024" loading="lazy" decoding="async"></a><div class="publication-content"><div class="publication-tags"><span class="publication-tag publication-tag--journal">Journal</span><a class="publication-tag publication-rank publication-rank--q1" href="https://www.scimagojr.com/journalsearch.php?q=29994&amp;tip=sid" target="_blank" rel="noopener noreferrer" title="SCImago 2025: best subject-category quartile Q1; current venue ranking, not publication-year ranking">SJR Q1</a></div>
+<div class="publication-heading">
+<h4><a href="https://doi.org/10.1016/j.appet.2020.104813" target="_blank" rel="noopener noreferrer">Ingested but not perceived: Response to satiety cues disrupted by perceptual load</a></h4>
+<div class="altmetric-embed" data-badge-type="donut" data-doi="10.1016/j.appet.2020.104813" data-badge-popover="left" data-link-target="_blank" data-hide-no-mentions="true"></div>
+</div>
+<p class="authors">Jenny Morris, Chi Thanh Vi, Marianna Obrist, Sophie Forster, Martin R.Yeomans</p>
+<div class="venue">Appetite. August 2020.</div>
+<p class="publication-download"><a href="files/publications/32-ingested-but-not-perceived-response-to-satiety-cues-disrupted-by-perceptual-load.pdf" download>[PDF]</a> <a href="files/bibtex/2020-33-ingested-but-not-perceived-response-to-satiety-cues-disrupted-by-perceptual-load.bib" download>[BibTeX]</a></p></div></article><article class="publication with-preview"><a class="paper-preview" href="images/publication-previews/paper-ac82e92bc913a1.webp" target="_blank" rel="noopener noreferrer" aria-label="View the first page of LeviSense: A Platform for the Multisensory Integration in Levitating Food and Insights into its Effect on Flavour Perception"><img src="images/publication-previews/paper-ac82e92bc913a1.webp" alt="First page of LeviSense: A Platform for the Multisensory Integration in Levitating Food and Insights into its Effect on Flavour Perception" width="768" height="1024" loading="lazy" decoding="async"></a><div class="publication-content"><div class="publication-tags"><span class="publication-tag publication-tag--journal">Journal</span><a class="publication-tag publication-rank publication-rank--q1" href="https://www.scimagojr.com/journalsearch.php?q=12960&amp;tip=sid" target="_blank" rel="noopener noreferrer" title="SCImago 2025: best subject-category quartile Q1; current venue ranking, not publication-year ranking">SJR Q1</a></div>
+<div class="publication-heading">
+<h4><a href="https://doi.org/10.1016/j.ijhcs.2020.102428" target="_blank" rel="noopener noreferrer">LeviSense: A Platform for the Multisensory Integration in Levitating Food and Insights into its Effect on Flavour Perception</a></h4>
+<div class="altmetric-embed" data-badge-type="donut" data-doi="10.1016/j.ijhcs.2020.102428" data-badge-popover="left" data-link-target="_blank" data-hide-no-mentions="true"></div>
+</div>
+<p class="authors">Chi Thanh Vi, Asier Marzo, Gianluca Memoli, Emanuela Maggioni, Damien Ablart, Martin Yeomans, Marianna Obrist</p>
+<div class="venue">International Journal of Human-Computer Studies (IJHCS). Volume 139, July 2020, 102428.</div>
+<p class="publication-download"><a href="files/publications/33-levisense-a-platform-for-the-multisensory-integration-in-levitating-food-and-insights-into-its-effect-on-flavo.pdf" download>[PDF]</a> <a href="files/bibtex/2020-34-levisense-a-platform-for-the-multisensory-integration-in-levitating-food-and-insights-into-its-.bib" download>[BibTeX]</a></p></div></article>
+</div>
+<h3 id="publications-2018">2018</h3>
+<div class="publication-year">
+<article class="publication with-preview"><a class="paper-preview" href="images/publication-previews/paper-d6f6cd955656d1.webp" target="_blank" rel="noopener noreferrer" aria-label="View the first page of TasteBud: Bring Taste Back into the Game"><img src="images/publication-previews/paper-d6f6cd955656d1.webp" alt="First page of TasteBud: Bring Taste Back into the Game" width="768" height="994" loading="lazy" decoding="async"></a><div class="publication-content"><div class="publication-tags"><span class="publication-tag publication-tag--conference">Conference</span></div>
+<div class="publication-heading">
+<h4><a href="https://doi.org/10.1145/3279954.3279955" target="_blank" rel="noopener noreferrer">TasteBud: Bring Taste Back into the Game</a></h4>
+<div class="altmetric-embed" data-badge-type="donut" data-doi="10.1145/3279954.3279955" data-badge-popover="left" data-link-target="_blank" data-hide-no-mentions="true"></div>
+</div>
+<p class="authors">Chi Thanh Vi, Daniel Arthur, Marianna Obrist</p>
+<div class="venue">3rd ACM SIGCHI International Workshop on Multisensory Approaches to Human-Food Interaction (MHFI'18)</div>
+<p class="publication-download"><a href="files/publications/34-tastebud-bring-taste-back-into-the-game.pdf" download>[PDF]</a> <a href="files/bibtex/2018-35-tastebud-bring-taste-back-into-the-game.bib" download>[BibTeX]</a></p></div></article><article class="publication with-preview"><a class="paper-preview" href="images/publication-previews/paper-d13e064505e8c2.webp" target="_blank" rel="noopener noreferrer" aria-label="View the first page of Sour Promotes Risk-Taking: An Investigation into the Effect of Taste on Risk-Taking Behaviour in Humans"><img src="images/publication-previews/paper-d13e064505e8c2.webp" alt="First page of Sour Promotes Risk-Taking: An Investigation into the Effect of Taste on Risk-Taking Behaviour in Humans" width="768" height="1010" loading="lazy" decoding="async"></a><div class="publication-content"><div class="publication-tags"><span class="publication-tag publication-tag--journal">Journal</span><a class="publication-tag publication-rank publication-rank--q1" href="https://www.scimagojr.com/journalsearch.php?q=21100200805&amp;tip=sid" target="_blank" rel="noopener noreferrer" title="SCImago 2025: best subject-category quartile Q1; current venue ranking, not publication-year ranking">SJR Q1</a></div>
+<div class="publication-heading">
+<h4><a href="https://doi.org/10.1038/s41598-018-26164-3" target="_blank" rel="noopener noreferrer">Sour Promotes Risk-Taking: An Investigation into the Effect of Taste on Risk-Taking Behaviour in Humans</a></h4>
+<div class="altmetric-embed" data-badge-type="donut" data-doi="10.1038/s41598-018-26164-3" data-badge-popover="left" data-link-target="_blank" data-hide-no-mentions="true"></div>
+</div>
+<p class="authors">Chi Thanh Vi, Marianna Obrist</p>
+<div class="venue">Nature Scientific Reports, volume 8, article number: 7987</div>
+<p class="publication-download"><a href="files/publications/35-sour-promotes-risk-taking-an-investigation-into-the-effect-of-taste-on-risk-taking-behaviour-in-humans.pdf" download>[PDF]</a> <a href="files/bibtex/2018-36-sour-promotes-risk-taking-an-investigation-into-the-effect-of-taste-on-risk-taking-behaviour-in.bib" download>[BibTeX]</a></p></div></article>
+</div>
+<h3 id="publications-2017">2017</h3>
+<div class="publication-year">
+<article class="publication with-preview"><a class="paper-preview" href="images/publication-previews/paper-2c450c5d108646.webp" target="_blank" rel="noopener noreferrer" aria-label="View the first page of The how and why behind a multisensory art display"><img src="images/publication-previews/paper-2c450c5d108646.webp" alt="First page of The how and why behind a multisensory art display" width="768" height="1028" loading="lazy" decoding="async"></a><div class="publication-content"><div class="publication-tags"><span class="publication-tag publication-tag--magazine">Magazine</span><a class="publication-tag publication-rank publication-rank--q4" href="https://www.scimagojr.com/journalsearch.php?q=4000148705&amp;tip=sid" target="_blank" rel="noopener noreferrer" title="SCImago 2025: best subject-category quartile Q4; current venue ranking, not publication-year ranking">SJR Q4</a></div>
+<div class="publication-heading">
+<h4><a href="https://doi.org/10.1145/3137091" target="_blank" rel="noopener noreferrer">The how and why behind a multisensory art display</a></h4>
+<div class="altmetric-embed" data-badge-type="donut" data-doi="10.1145/3137091" data-badge-popover="left" data-link-target="_blank" data-hide-no-mentions="true"></div>
+</div>
+<p class="authors">Damien Ablart, Carlos Velasco, Chi Thanh Vi, Elia Gatti, Marianna Obrist</p>
+<div class="venue">ACM Magazine Interaction. Volume 24 Issue 6, November + December 2017. Pages 38-43.</div>
+<p class="publication-download"><a href="files/publications/36-the-how-and-why-behind-a-multisensory-art-display.pdf" download>[PDF]</a> <a href="files/bibtex/2017-37-the-how-and-why-behind-a-multisensory-art-display.bib" download>[BibTeX]</a></p></div></article><article class="publication with-preview"><a class="paper-preview" href="images/publication-previews/paper-48319185c63536.webp" target="_blank" rel="noopener noreferrer" aria-label="View the first page of Gustatory Interface: The Challenges of 'How' to Stimulate the Sense of Taste"><img src="images/publication-previews/paper-48319185c63536.webp" alt="First page of Gustatory Interface: The Challenges of 'How' to Stimulate the Sense of Taste" width="768" height="994" loading="lazy" decoding="async"></a><div class="publication-content"><div class="publication-tags"><span class="publication-tag publication-tag--conference">Conference</span></div>
+<div class="publication-heading">
+<h4><a href="https://doi.org/10.1145/3141788.3141794" target="_blank" rel="noopener noreferrer">Gustatory Interface: The Challenges of 'How' to Stimulate the Sense of Taste</a></h4>
+<div class="altmetric-embed" data-badge-type="donut" data-doi="10.1145/3141788.3141794" data-badge-popover="left" data-link-target="_blank" data-hide-no-mentions="true"></div>
+</div>
+<p class="authors">Chi Thanh Vi, Damien Ablart, Daniel Arthur, Marianna Obrist</p>
+<div class="venue">MHFI'17. Glasgow, UK. 2017.</div>
+<p class="publication-download"><a href="files/publications/37-gustatory-interface-the-challenges-of-how-to-stimulate-the-sense-of-taste.pdf" download>[PDF]</a> <a href="files/bibtex/2017-38-gustatory-interface-the-challenges-of-how-to-stimulate-the-sense-of-taste.bib" download>[BibTeX]</a></p></div></article><article class="publication with-preview"><a class="paper-preview" href="images/publication-previews/paper-514abe445ca4c5.webp" target="_blank" rel="noopener noreferrer" aria-label="View the first page of TastyFloats: A Contactless Food Delivery System"><img src="images/publication-previews/paper-514abe445ca4c5.webp" alt="First page of TastyFloats: A Contactless Food Delivery System" width="768" height="994" loading="lazy" decoding="async"></a><div class="publication-content"><div class="publication-tags"><span class="publication-tag publication-tag--conference">Conference</span></div>
+<div class="publication-heading">
+<h4><a href="https://doi.org/10.1145/3132272.3134123" target="_blank" rel="noopener noreferrer">TastyFloats: A Contactless Food Delivery System</a></h4>
+<div class="altmetric-embed" data-badge-type="donut" data-doi="10.1145/3132272.3134123" data-badge-popover="left" data-link-target="_blank" data-hide-no-mentions="true"></div>
+</div>
+<p class="authors">Chi Thanh Vi, Asier Marzo, Damien Ablart, Gianluca Memoli, Sriram Subramanian, Bruce Drinkwater, Marianna Obrist</p>
+<div class="venue">
+<span>✭Best Demo Award✭</span><br>
+				ACM International Conference on Interactive Surfaces and Spaces (ISS). Brighton, UK. 2017.<br>
+				<a href="https://www.youtube.com/watch?v=JpL9n3TLCjc&amp;t=3s" target="_blank" rel="noopener noreferrer">Video</a>
+</div>
+<p class="publication-download"><a href="files/publications/38-tastyfloats-a-contactless-food-delivery-system.pdf" download>[PDF]</a> <a href="files/bibtex/2017-39-tastyfloats-a-contactless-food-delivery-system.bib" download>[BibTeX]</a></p></div></article><article class="publication with-preview"><a class="paper-preview" href="images/publication-previews/paper-d7bc66837b5898.webp" target="_blank" rel="noopener noreferrer" aria-label="View the first page of What Did I Sniff? Mapping Scents Onto Driving-Related Messages"><img src="images/publication-previews/paper-d7bc66837b5898.webp" alt="First page of What Did I Sniff? Mapping Scents Onto Driving-Related Messages" width="768" height="994" loading="lazy" decoding="async"></a><div class="publication-content"><div class="publication-tags"><span class="publication-tag publication-tag--conference">Conference</span><a class="publication-tag publication-rank publication-rank--b" href="https://portal.core.edu.au/conf-ranks/2349/" target="_blank" rel="noopener noreferrer" title="CORE / ICORE 2026: Automotive_UI, rank B; current venue ranking, not publication-year ranking">CORE B</a></div>
+<div class="publication-heading">
+<h4><a href="https://doi.org/10.1145/3122986.3122998" target="_blank" rel="noopener noreferrer">What Did I Sniff? Mapping Scents Onto Driving-Related Messages</a></h4>
+<div class="altmetric-embed" data-badge-type="donut" data-doi="10.1145/3122986.3122998" data-badge-popover="left" data-link-target="_blank" data-hide-no-mentions="true"></div>
+</div>
+<p class="authors">Dmitrijs Dmitrenko, Emanuela Maggioni, Chi Thanh Vi, Marianna Obrist</p>
+<div class="venue">AutomotiveUI '17. Oldenburg, Germany, September 24 – 27, 2017</div>
+<p class="publication-download"><a href="files/publications/39-what-did-i-sniff-mapping-scents-onto-driving-related-messages.pdf" download>[PDF]</a> <a href="files/bibtex/2017-40-what-did-i-sniff-mapping-scents-onto-driving-related-messages.bib" download>[BibTeX]</a></p></div></article><article class="publication with-preview"><a class="paper-preview" href="images/publication-previews/paper-a20e45d851911b.webp" target="_blank" rel="noopener noreferrer" aria-label="View the first page of Neuroanatomical Correlates of Perceived Usability"><img src="images/publication-previews/paper-a20e45d851911b.webp" alt="First page of Neuroanatomical Correlates of Perceived Usability" width="768" height="994" loading="lazy" decoding="async"></a><div class="publication-content"><div class="publication-tags"><span class="publication-tag publication-tag--conference">Conference</span><a class="publication-tag publication-rank publication-rank--astar" href="https://portal.core.edu.au/conf-ranks/?by=acronym&amp;search=UIST&amp;source=ICORE2026" target="_blank" rel="noopener noreferrer" title="CORE / ICORE 2026: UIST, rank A*; current venue ranking, not publication-year ranking">CORE A*</a></div>
+<div class="publication-heading">
+<h4><a href="https://doi.org/10.1145/3126594.3126657" target="_blank" rel="noopener noreferrer">Neuroanatomical Correlates of Perceived Usability</a></h4>
+<div class="altmetric-embed" data-badge-type="donut" data-doi="10.1145/3126594.3126657" data-badge-popover="left" data-link-target="_blank" data-hide-no-mentions="true"></div>
+</div>
+<p class="authors">Chi Thanh Vi, Kasper Hornbæk, Sriram Subramanian</p>
+<div class="venue">ACM Symposium on User Interface Software and Technology (UIST 2017). Quebec, Canada<br>
+				<a href="https://www.youtube.com/watch?v=tCofx7e15mc" target="_blank" rel="noopener noreferrer">Video</a>
+</div>
+<p class="publication-download"><a href="files/publications/40-neuroanatomical-correlates-of-perceived-usability.pdf" download>[PDF]</a> <a href="files/bibtex/2017-41-neuroanatomical-correlates-of-perceived-usability.bib" download>[BibTeX]</a></p></div></article><article class="publication with-preview"><a class="paper-preview" href="images/publication-previews/paper-a2cb57b98e2def.webp" target="_blank" rel="noopener noreferrer" aria-label="View the first page of Not just seeing, but also feeling Art: Mid-air Haptic Experiences integrated in a Multisensory Art Exhibition"><img src="images/publication-previews/paper-a2cb57b98e2def.webp" alt="First page of Not just seeing, but also feeling Art: Mid-air Haptic Experiences integrated in a Multisensory Art Exhibition" width="768" height="1025" loading="lazy" decoding="async"></a><div class="publication-content"><div class="publication-tags"><span class="publication-tag publication-tag--journal">Journal</span><a class="publication-tag publication-rank publication-rank--q1" href="https://www.scimagojr.com/journalsearch.php?q=12960&amp;tip=sid" target="_blank" rel="noopener noreferrer" title="SCImago 2025: best subject-category quartile Q1; current venue ranking, not publication-year ranking">SJR Q1</a></div>
+<div class="publication-heading">
+<h4><a href="https://doi.org/10.1016/j.ijhcs.2017.06.004" target="_blank" rel="noopener noreferrer">Not just seeing, but also feeling Art: Mid-air Haptic Experiences integrated in a Multisensory Art Exhibition</a></h4>
+<div class="altmetric-embed" data-badge-type="donut" data-doi="10.1016/j.ijhcs.2017.06.004" data-badge-popover="left" data-link-target="_blank" data-hide-no-mentions="true"></div>
+</div>
+<p class="authors">Chi Thanh Vi, Damien Ablart, Elia Gatti, Calos Velosco, Marianna Obrist</p>
+<div class="venue">International Journal of Human-Computer Studies (IJHCS). vol. 108, p. 1-14. December 2017.</div>
+<p class="publication-download"><a href="files/publications/41-not-just-seeing-but-also-feeling-art-mid-air-haptic-experiences-integrated-in-a-multisensory-art-exhibition.pdf" download>[PDF]</a> <a href="files/bibtex/2017-42-not-just-seeing-but-also-feeling-art-mid-air-haptic-experiences-integrated-in-a-multisensory-ar.bib" download>[BibTeX]</a></p></div></article><article class="publication with-preview"><a class="paper-preview" href="images/publication-previews/paper-missing-43-2026.webp" target="_blank" rel="noopener noreferrer" aria-label="View the first page of Agency in mid-air Interfaces"><img src="images/publication-previews/paper-missing-43-2026.webp" alt="First page of Agency in mid-air Interfaces" width="768" height="994" loading="lazy" decoding="async"></a><div class="publication-content"><div class="publication-tags"><span class="publication-tag publication-tag--conference">Conference</span><a class="publication-tag publication-rank publication-rank--astar" href="https://portal.core.edu.au/conf-ranks/?by=acronym&amp;search=CHI&amp;source=ICORE2026" target="_blank" rel="noopener noreferrer" title="CORE / ICORE 2026: CHI, rank A*; current venue ranking, not publication-year ranking">CORE A*</a></div><div class="publication-heading">
+<h4><a href="https://doi.org/10.1145/3025453.3025457" target="_blank" rel="noopener noreferrer">Agency in mid-air Interfaces</a></h4>
+<div class="altmetric-embed" data-badge-type="donut" data-doi="10.1145/3025453.3025457" data-badge-popover="left" data-link-target="_blank" data-hide-no-mentions="true"></div>
+</div>
+<p class="authors">Patricia Cornelio Martinez, Silvana De Pirro, Chi Thanh Vi, Sriram Subramanian</p>
+<div class="venue">In proceedings of the ACM CHI Conference on Human Factors in Computing Systems (CHI 2017). Denver. USA<br>
+				<a href="https://www.youtube.com/watch?v=ETIJsaEOhBI" target="_blank" rel="noopener noreferrer">Video</a>
+</div><p class="publication-download"><a href="files/publications/42-agency-in-mid-air-interfaces.pdf" download>[PDF]</a> <a href="files/bibtex/2017-43-agency-in-mid-air-interfaces.bib" download>[BibTeX]</a></p></div></article><article class="publication with-preview"><a class="paper-preview" href="images/publication-previews/paper-a4f353923dd8b0.webp" target="_blank" rel="noopener noreferrer" aria-label="View the first page of Multisensory Experiences in HCI"><img src="images/publication-previews/paper-a4f353923dd8b0.webp" alt="First page of Multisensory Experiences in HCI" width="768" height="1049" loading="lazy" decoding="async"></a><div class="publication-content"><div class="publication-tags"><span class="publication-tag publication-tag--magazine">Magazine</span><a class="publication-tag publication-rank publication-rank--q1" href="https://www.scimagojr.com/journalsearch.php?q=25531&amp;tip=sid" target="_blank" rel="noopener noreferrer" title="SCImago 2025: best subject-category quartile Q1 (Media Technology); current venue ranking">SJR Q1</a></div>
+<div class="publication-heading">
+<h4><a href="https://doi.org/10.1109/MMUL.2017.33" target="_blank" rel="noopener noreferrer">Multisensory Experiences in HCI</a></h4>
+<div class="altmetric-embed" data-badge-type="donut" data-doi="10.1109/MMUL.2017.33" data-badge-popover="left" data-link-target="_blank" data-hide-no-mentions="true"></div>
+</div>
+<p class="authors">Marianna Obrist, Elia Gatti, Emanuela Maggioni, Chi Thanh Vi, Carlos Velasco</p>
+<div class="venue">In IEEE MultiMedia, vol. 24, no. 2, pp. 9-13, Apr.-June 2017.</div>
+<p class="publication-download"><a href="files/publications/43-multisensory-experiences-in-hci.pdf" download>[PDF]</a> <a href="files/bibtex/2017-44-multisensory-experiences-in-hci.bib" download>[BibTeX]</a></p></div></article>
+</div>
+<h3 id="publications-2016">2016</h3>
+<div class="publication-year">
+<article class="publication with-preview"><a class="paper-preview" href="images/publication-previews/paper-fa6ad498f56925.webp" target="_blank" rel="noopener noreferrer" aria-label="View the first page of A Comparison of Scent-Delivery Devices and Their Meaningful Use for In-Car Olfactory Interaction"><img src="images/publication-previews/paper-fa6ad498f56925.webp" alt="First page of A Comparison of Scent-Delivery Devices and Their Meaningful Use for In-Car Olfactory Interaction" width="768" height="994" loading="lazy" decoding="async"></a><div class="publication-content"><div class="publication-tags"><span class="publication-tag publication-tag--conference">Conference</span><a class="publication-tag publication-rank publication-rank--b" href="https://portal.core.edu.au/conf-ranks/2349/" target="_blank" rel="noopener noreferrer" title="CORE / ICORE 2026: Automotive_UI, rank B; current venue ranking, not publication-year ranking">CORE B</a></div>
+<div class="publication-heading">
+<h4><a href="https://doi.org/10.1145/3003715.3005464" target="_blank" rel="noopener noreferrer">A Comparison of Scent-Delivery Devices and Their Meaningful Use for In-Car Olfactory Interaction</a></h4>
+<div class="altmetric-embed" data-badge-type="donut" data-doi="10.1145/3003715.3005464" data-badge-popover="left" data-link-target="_blank" data-hide-no-mentions="true"></div>
+</div>
+<p class="authors">Dmitrijs Dmitrenko, Chi Thanh Vi, and Marianna Obrist</p>
+<div class="venue">Automotive'UI 16. Ann Arbor, MI, USA</div>
+<p class="publication-download"><a href="files/publications/44-a-comparison-of-scent-delivery-devices-and-their-meaningful-use-for-in-car-olfactory-interaction.pdf" download>[PDF]</a> <a href="files/bibtex/2016-45-a-comparison-of-scent-delivery-devices-and-their-meaningful-use-for-in-car-olfactory-interactio.bib" download>[BibTeX]</a></p></div></article><article class="publication with-preview"><a class="paper-preview" href="images/publication-previews/paper-f0f1154254b035.webp" target="_blank" rel="noopener noreferrer" aria-label="View the first page of Touch, Taste, &amp; Smell User Interfaces: The Future of Multisensory HCI"><img src="images/publication-previews/paper-f0f1154254b035.webp" alt="First page of Touch, Taste, &amp; Smell User Interfaces: The Future of Multisensory HCI" width="768" height="594" loading="lazy" decoding="async"></a><div class="publication-content"><div class="publication-tags"><span class="publication-tag publication-tag--conference">Conference</span></div>
+<div class="publication-heading">
+<h4><a href="https://doi.org/10.1145/2851581.2856462" target="_blank" rel="noopener noreferrer">Touch, Taste, &amp; Smell User Interfaces: The Future of Multisensory HCI</a></h4>
+<div class="altmetric-embed" data-badge-type="donut" data-doi="10.1145/2851581.2856462" data-badge-popover="left" data-link-target="_blank" data-hide-no-mentions="true"></div>
+</div>
+<p class="authors">Marianna Obrist, Carlos Velasco, Chi Thanh Vi, Nimesha Ranasinghe, Ali Israr, Adrian Cheok, Charles Spence, Ponnampalam Gopalakrishnakone</p>
+<div class="venue">Proceedings of the 2016 CHI Conference Extended Abstracts on Human Factors in Computing Systems, San Jose, CA, USA</div>
+<p class="publication-download"><a href="files/publications/45-touch-taste-smell-user-interfaces-the-future-of-multisensory-hci.pdf" download>[PDF]</a> <a href="files/bibtex/2016-46-touch-taste-smell-user-interfaces-the-future-of-multisensory-hci.bib" download>[BibTeX]</a></p></div></article><article class="publication with-preview"><a class="paper-preview" href="images/publication-previews/paper-missing-47-2026.webp" target="_blank" rel="noopener noreferrer" aria-label="View the first page of A Comparison of Scent-Delivery Devices and their Meaningful Use"><img src="images/publication-previews/paper-missing-47-2026.webp" alt="First page of A Comparison of Scent-Delivery Devices and their Meaningful Use" width="768" height="594" loading="lazy" decoding="async"></a><div class="publication-content"><div class="publication-tags"><span class="publication-tag publication-tag--conference">Conference</span></div><h4>A Comparison of Scent-Delivery Devices and their Meaningful Use</h4>
+<p class="authors">Dmitrijs Dmitrenko, Chi Thanh Vi, Marianna Obrist</p>
+<div class="venue">CHI'16 Workshop on Touch, Taste, &amp; Smell User Interfaces: The Future of Multisensory HCI, San Jose, CA, USA</div><p class="publication-download"><a href="files/publications/46-a-comparison-of-scent-delivery-devices-and-their-meaningful-use.pdf" download>[PDF]</a> <a href="files/bibtex/2016-47-a-comparison-of-scent-delivery-devices-and-their-meaningful-use.bib" download>[BibTeX]</a></p></div></article><article class="publication with-preview"><a class="paper-preview" href="images/publication-previews/paper-7394db509df175.webp" target="_blank" rel="noopener noreferrer" aria-label="View the first page of Sensing the future of HCI: touch, taste, and smell user interfaces"><img src="images/publication-previews/paper-7394db509df175.webp" alt="First page of Sensing the future of HCI: touch, taste, and smell user interfaces" width="768" height="1028" loading="lazy" decoding="async"></a><div class="publication-content"><div class="publication-tags"><span class="publication-tag publication-tag--magazine">Magazine</span><a class="publication-tag publication-rank publication-rank--q4" href="https://www.scimagojr.com/journalsearch.php?q=4000148705&amp;tip=sid" target="_blank" rel="noopener noreferrer" title="SCImago 2025: best subject-category quartile Q4; current venue ranking, not publication-year ranking">SJR Q4</a></div>
+<div class="publication-heading">
+<h4><a href="https://doi.org/10.1145/2973568" target="_blank" rel="noopener noreferrer">Sensing the future of HCI: touch, taste, and smell user interfaces</a></h4>
+<div class="altmetric-embed" data-badge-type="donut" data-doi="10.1145/2973568" data-badge-popover="left" data-link-target="_blank" data-hide-no-mentions="true"></div>
+</div>
+<p class="authors">Marianna Obrist, Carlos Velasco, Chi Thanh Vi, Nimesha Ranasinghe, Ali Israr, Adrian Cheok, Charles Spence, Ponnampalam Gopalakrishnakone</p>
+<div class="venue">ACM Magazine Interaction. Volume 23 Issue 5, September + October 2016. Pages 40-49</div>
+<p class="publication-download"><a href="files/publications/47-sensing-the-future-of-hci-touch-taste-and-smell-user-interfaces.pdf" download>[PDF]</a> <a href="files/bibtex/2016-48-sensing-the-future-of-hci-touch-taste-and-smell-user-interfaces.bib" download>[BibTeX]</a></p></div></article><article class="publication with-preview"><a class="paper-preview" href="images/publication-previews/paper-20d0c5f82a0576.webp" target="_blank" rel="noopener noreferrer" aria-label="View the first page of Enhancing Interactivity with Transcranial Direct Current Stimulation"><img src="images/publication-previews/paper-20d0c5f82a0576.webp" alt="First page of Enhancing Interactivity with Transcranial Direct Current Stimulation" width="768" height="594" loading="lazy" decoding="async"></a><div class="publication-content"><div class="publication-tags"><span class="publication-tag publication-tag--conference">Conference</span></div>
+<div class="publication-heading">
+<h4><a href="https://doi.org/10.1145/2876456.2879482" target="_blank" rel="noopener noreferrer">Enhancing Interactivity with Transcranial Direct Current Stimulation</a></h4>
+<div class="altmetric-embed" data-badge-type="donut" data-doi="10.1145/2876456.2879482" data-badge-popover="left" data-link-target="_blank" data-hide-no-mentions="true"></div>
+</div>
+<p class="authors">Bo Wan, Chi Thanh Vi, Sriram Subramanian, Diego Martinez Plasencia</p>
+<div class="venue">International Conference on Intelligent User Interfaces Companion (IUI Companion '16). Sonoma, California. 2016</div>
+<p class="publication-download"><a href="files/publications/48-enhancing-interactivity-with-transcranial-direct-current-stimulation.pdf" download>[PDF]</a> <a href="files/bibtex/2016-49-enhancing-interactivity-with-transcranial-direct-current-stimulation.bib" download>[BibTeX]</a></p></div></article>
+</div>
+<h3 id="publications-2015">2015 and earlier</h3>
+<div class="publication-year">
+<article class="publication with-preview"><a class="paper-preview" href="images/publication-previews/paper-missing-50-2026.webp" target="_blank" rel="noopener noreferrer" aria-label="View the first page of Continuous Tactile Feedback for Motor-Imagery based Brain-Computer Interaction in a Multitasking Context"><img src="images/publication-previews/paper-missing-50-2026.webp" alt="First page of Continuous Tactile Feedback for Motor-Imagery based Brain-Computer Interaction in a Multitasking Context" width="708" height="1000" loading="lazy" decoding="async"></a><div class="publication-content"><div class="publication-tags"><span class="publication-tag publication-tag--conference">Conference</span><a class="publication-tag publication-rank publication-rank--b" href="https://portal.core.edu.au/conf-ranks/?by=acronym&amp;search=Interact&amp;source=ICORE2026" target="_blank" rel="noopener noreferrer" title="CORE / ICORE 2026: Interact, rank B; current venue ranking, not publication-year ranking">CORE B</a></div><div class="publication-heading">
+<h4><a href="https://doi.org/10.1007/978-3-319-22701-6_36" target="_blank" rel="noopener noreferrer">Continuous Tactile Feedback for Motor-Imagery based Brain-Computer Interaction in a Multitasking Context</a></h4>
+<div class="altmetric-embed" data-badge-type="donut" data-doi="10.1007/978-3-319-22701-6_36" data-badge-popover="left" data-link-target="_blank" data-hide-no-mentions="true"></div>
+</div>
+<p class="authors">Camille Jeunet, Chi Thanh Vi, Daniel Spelmezan, Bernard Nkaoua, Fabien Lotte, Sriram Subramanian</p>
+<div class="venue">IFIP International Conference on Human-Computer Interaction (INTERACT 2015). Bamberg, Germany<br>
+				<a href="https://youtu.be/myAne7doiH4" target="_blank" rel="noopener noreferrer">Video</a>
+</div><p class="publication-download"><a href="files/publications/49-continuous-tactile-feedback-for-motor-imagery-based-brain-computer-interaction-in-a-multitasking-context.pdf" download>[PDF]</a> <a href="files/bibtex/2015-50-continuous-tactile-feedback-for-motor-imagery-based-brain-computer-interaction-in-a-multitaskin.bib" download>[BibTeX]</a></p></div></article><article class="publication with-preview"><a class="paper-preview" href="images/publication-previews/paper-3950cb47733943.webp" target="_blank" rel="noopener noreferrer" aria-label="View the first page of A Dynamic Flexible and Interactive Display Method of Digital Photographs"><img src="images/publication-previews/paper-3950cb47733943.webp" alt="First page of A Dynamic Flexible and Interactive Display Method of Digital Photographs" width="768" height="1024" loading="lazy" decoding="async"></a><div class="publication-content"><div class="publication-tags"><span class="publication-tag publication-tag--journal">Journal</span><a class="publication-tag publication-rank publication-rank--q2" href="https://www.scimagojr.com/journalsearch.php?q=19400158708&amp;tip=sid" target="_blank" rel="noopener noreferrer" title="SCImago 2025: best subject-category quartile Q2; current venue ranking, not publication-year ranking">SJR Q2</a></div>
+<div class="publication-heading">
+<h4><a href="https://doi.org/10.1016/j.entcom.2014.08.005" target="_blank" rel="noopener noreferrer">A Dynamic Flexible and Interactive Display Method of Digital Photographs</a></h4>
+<div class="altmetric-embed" data-badge-type="donut" data-doi="10.1016/j.entcom.2014.08.005" data-badge-popover="left" data-link-target="_blank" data-hide-no-mentions="true"></div>
+</div>
+<p class="authors">Chi Thanh Vi, Kazuki Takashima, Hitomi Yokoyama, Gengdai Liu, Yuichi Itoh, Sriram Subramanian, Yoshifumi Kitamura</p>
+<div class="venue">Entertainment Computing, November 2014. ISSN 1875-9521<br>
+				<a href="https://www.youtube.com/watch?v=AxWjhSkThew" target="_blank" rel="noopener noreferrer">Video</a>
+</div>
+<p class="publication-download"><a href="files/publications/50-a-dynamic-flexible-and-interactive-display-method-of-digital-photographs.pdf" download>[PDF]</a> <a href="files/bibtex/2014-51-a-dynamic-flexible-and-interactive-display-method-of-digital-photographs.bib" download>[BibTeX]</a></p></div></article><article class="publication with-preview"><a class="paper-preview" href="images/publication-previews/paper-fd517816ca4c6f.webp" target="_blank" rel="noopener noreferrer" aria-label="View the first page of Quantifying EEG Measured Task Engagement for use in Gaming Applications"><img src="images/publication-previews/paper-fd517816ca4c6f.webp" alt="First page of Quantifying EEG Measured Task Engagement for use in Gaming Applications" width="768" height="1087" loading="lazy" decoding="async"></a><div class="publication-content"><div class="publication-tags"><span class="publication-tag publication-tag--report">Report</span></div>
+<h4>Quantifying EEG Measured Task Engagement for use in Gaming Applications</h4>
+<p class="authors">Chi Thanh Vi, Jason Alexander, Pourang Irani, Behrad Babaee, Sriram Subramanian</p>
+<div class="venue">University of Bristol. November 2014</div>
+<p class="publication-download"><a href="files/publications/51-quantifying-eeg-measured-task-engagement-for-use-in-gaming-applications.pdf" download>[PDF]</a> <a href="files/bibtex/2014-52-quantifying-eeg-measured-task-engagement-for-use-in-gaming-applications.bib" download>[BibTeX]</a></p></div></article><article class="publication with-preview"><a class="paper-preview" href="images/publication-previews/paper-4a2bb36962a3b2.webp" target="_blank" rel="noopener noreferrer" aria-label="View the first page of Error Related Negativity in Observing Interactive Tasks"><img src="images/publication-previews/paper-4a2bb36962a3b2.webp" alt="First page of Error Related Negativity in Observing Interactive Tasks" width="768" height="994" loading="lazy" decoding="async"></a><div class="publication-content"><div class="publication-tags"><span class="publication-tag publication-tag--conference">Conference</span><a class="publication-tag publication-rank publication-rank--astar" href="https://portal.core.edu.au/conf-ranks/?by=acronym&amp;search=CHI&amp;source=ICORE2026" target="_blank" rel="noopener noreferrer" title="CORE / ICORE 2026: CHI, rank A*; current venue ranking, not publication-year ranking">CORE A*</a></div>
+<div class="publication-heading">
+<h4><a href="https://doi.org/10.1145/2556288.2557015" target="_blank" rel="noopener noreferrer">Error Related Negativity in Observing Interactive Tasks</a></h4>
+<div class="altmetric-embed" data-badge-type="donut" data-doi="10.1145/2556288.2557015" data-badge-popover="left" data-link-target="_blank" data-hide-no-mentions="true"></div>
+</div>
+<p class="authors">Chi Thanh Vi, Izdihar Jamil, David Coyle, Sriram Subramanian</p>
+<div class="venue">ACM CHI Conference on Human Factors in Computing Systems (CHI 2014), ACM. Toronto, Canada. 2014<br>
+				<a href="https://www.youtube.com/watch?v=n9COvMcY4D0" target="_blank" rel="noopener noreferrer">Video</a>
+</div>
+<p class="publication-download"><a href="files/publications/52-error-related-negativity-in-observing-interactive-tasks.pdf" download>[PDF]</a> <a href="files/bibtex/2014-53-error-related-negativity-in-observing-interactive-tasks.bib" download>[BibTeX]</a></p></div></article><article class="publication with-preview"><a class="paper-preview" href="images/publication-previews/paper-c6a3e9fd443daa.webp" target="_blank" rel="noopener noreferrer" aria-label="View the first page of D-FLIP: Dynamic &amp; Flexible Interactive PhotoShow"><img src="images/publication-previews/paper-c6a3e9fd443daa.webp" alt="First page of D-FLIP: Dynamic &amp; Flexible Interactive PhotoShow" width="768" height="994" loading="lazy" decoding="async"></a><div class="publication-content"><div class="publication-tags"><span class="publication-tag publication-tag--conference">Conference</span><a class="publication-tag publication-rank publication-rank--c" href="https://portal.core.edu.au/conf-ranks/?by=acronym&amp;search=ACE&amp;source=ICORE2026" target="_blank" rel="noopener noreferrer" title="CORE / ICORE 2026: ACE, rank C; current venue ranking, not publication-year ranking">CORE C</a></div>
+<div class="publication-heading">
+<h4><a href="https://doi.org/10.1007/978-3-319-03161-3_31" target="_blank" rel="noopener noreferrer">D-FLIP: Dynamic &amp; Flexible Interactive PhotoShow</a></h4>
+<div class="altmetric-embed" data-badge-type="donut" data-doi="10.1007/978-3-319-03161-3_31" data-badge-popover="left" data-link-target="_blank" data-hide-no-mentions="true"></div>
+</div>
+<p class="authors">Chi Thanh Vi, Kazuki Takashima, Hitomi Yokoyama, Gengdai Liu, Yuichi Itoh, Sriram Subramanian, Yoshifumi Kitamura</p>
+<div class="venue">
+<span>✭Hournorable Mention Paper Award✭ (top 5% submissions)</span><br>
+				In proceedings of Advances in Computer Entertainment (ACE 2013). Enschede, Netherlands<br>
+				<a href="https://www.youtube.com/watch?v=n9COvMcY4D0" target="_blank" rel="noopener noreferrer">Video</a>
+</div>
+<p class="publication-download"><a href="files/publications/53-d-flip-dynamic-flexible-interactive-photoshow.pdf" download>[PDF]</a> <a href="files/bibtex/2013-54-d-flip-dynamic-flexible-interactive-photoshow.bib" download>[BibTeX]</a></p></div></article><article class="publication with-preview"><a class="paper-preview" href="images/publication-previews/paper-77d9cc75330f12.webp" target="_blank" rel="noopener noreferrer" aria-label="View the first page of D-FLIP: Dynamic &amp; Flexible Interactive PhotoShow"><img src="images/publication-previews/paper-77d9cc75330f12.webp" alt="First page of D-FLIP: Dynamic &amp; Flexible Interactive PhotoShow" width="768" height="994" loading="lazy" decoding="async"></a><div class="publication-content"><div class="publication-tags"><span class="publication-tag publication-tag--conference">Conference</span></div>
+<div class="publication-heading">
+<h4><a href="https://doi.org/10.1145/2542284.2542290" target="_blank" rel="noopener noreferrer">D-FLIP: Dynamic &amp; Flexible Interactive PhotoShow</a></h4>
+<div class="altmetric-embed" data-badge-type="donut" data-doi="10.1145/2542284.2542290" data-badge-popover="left" data-link-target="_blank" data-hide-no-mentions="true"></div>
+</div>
+<p class="authors">Yoshifumi Kitamura, Chi Thanh Vi, Gengdai Liu, Kazuki Takashima, Yuichi Itoh, Sriram Subramanian</p>
+<div class="venue">ACM SIGGRAPH Asia Emerging Technologies 2013. Hong Kong, China. 2013</div>
+<p class="publication-download"><a href="files/publications/54-d-flip-dynamic-flexible-interactive-photoshow.pdf" download>[PDF]</a> <a href="files/bibtex/2013-55-d-flip-dynamic-flexible-interactive-photoshow.bib" download>[BibTeX]</a></p></div></article><article class="publication with-preview"><a class="paper-preview" href="images/publication-previews/paper-33af29b8013171.webp" target="_blank" rel="noopener noreferrer" aria-label="View the first page of Detecting Error-Related Negativity For Interaction Design"><img src="images/publication-previews/paper-33af29b8013171.webp" alt="First page of Detecting Error-Related Negativity For Interaction Design" width="768" height="994" loading="lazy" decoding="async"></a><div class="publication-content"><div class="publication-tags"><span class="publication-tag publication-tag--conference">Conference</span><a class="publication-tag publication-rank publication-rank--astar" href="https://portal.core.edu.au/conf-ranks/?by=acronym&amp;search=CHI&amp;source=ICORE2026" target="_blank" rel="noopener noreferrer" title="CORE / ICORE 2026: CHI, rank A*; current venue ranking, not publication-year ranking">CORE A*</a></div>
+<div class="publication-heading">
+<h4><a href="https://doi.org/10.1145/2207676.2207744" target="_blank" rel="noopener noreferrer">Detecting Error-Related Negativity For Interaction Design</a></h4>
+<div class="altmetric-embed" data-badge-type="donut" data-doi="10.1145/2207676.2207744" data-badge-popover="left" data-link-target="_blank" data-hide-no-mentions="true"></div>
+</div>
+<p class="authors">Chi Thanh Vi, Sriram Subramanian</p>
+<div class="venue">
+<span>✭Best Paper Award✭ (top 1% submissions)</span><br>
+				ACM CHI Conference on Human Factors in Computing Systems (CHI 2012), ACM. Austin, Texas, USA. 2012</div>
+<p class="publication-download"><a href="files/publications/55-detecting-error-related-negativity-for-interaction-design.pdf" download>[PDF]</a> <a href="files/bibtex/2012-56-detecting-error-related-negativity-for-interaction-design.bib" download>[BibTeX]</a></p></div></article><article class="publication with-preview"><a class="paper-preview" href="images/publication-previews/paper-e6d31eb98aebe8.webp" target="_blank" rel="noopener noreferrer" aria-label="View the first page of Online Single Trial Ern Detection As An Interaction Aid In HCI Applications"><img src="images/publication-previews/paper-e6d31eb98aebe8.webp" alt="First page of Online Single Trial Ern Detection As An Interaction Aid In HCI Applications" width="768" height="544" loading="lazy" decoding="async"></a><div class="publication-content"><div class="publication-tags"><span class="publication-tag publication-tag--conference">Conference</span></div>
+<h4>Online Single Trial Ern Detection As An Interaction Aid In HCI Applications</h4>
+<p class="authors">Chi Thanh Vi, Sriram Subramanian</p>
+<div class="venue">CHI 2011 Workshop on Brain and Body Interfaces: Designing for Meaningful Interaction. Vancouver, Canada. 2011</div>
+<p class="publication-download"><a href="files/publications/56-online-single-trial-ern-detection-as-an-interaction-aid-in-hci-applications.pdf" download>[PDF]</a> <a href="files/bibtex/2011-57-online-single-trial-ern-detection-as-an-interaction-aid-in-hci-applications.bib" download>[BibTeX]</a></p></div></article>
+</div>
+</div></section>
+<section id="teaching"><h2>Teaching</h2>
+<div class="section-body">
+<p><em>I teach a variety of courses related to Computer Science and Human-Computer Interaction. My teaching pedagogy aims to foster a deep understanding of fundamental concepts, promote critical thinking and problem-solving skills, and encourage active engagement with the subject matter. By providing real-world projects and collaborative activities, students can apply theoretical knowledge to practical scenarios, fostering a deeper understanding of concepts. Here are some of the courses I currently offer:</em></p>
+<p class="section-intro">Courses listed in alphabetical order.</p>
+<h3>Applied AI and Big Data in Business</h3>
+<p>Apply AI and big data to understand customers, inform business decisions, and create business value.</p>
+<h3>Data Structures and Algorithms</h3>
+<p>Design efficient solutions by choosing appropriate data structures and analysing algorithm performance.</p>
+<h3>Design Thinking</h3>
+<p>Develop human-centred solutions through empathy, problem framing, ideation, prototyping, and testing.</p>
+<h3>Digital Signal Processing</h3>
+<p>Analyse and transform digital signals using sampling, filtering, and frequency-domain techniques.</p>
+<h3>Human-Computer Interaction</h3>
+<p>Understand how people interact with technology to design and evaluate usable interactive systems.</p>
+<h3>Object-Oriented Programming</h3>
+<p>Build maintainable software using object-oriented principles and reusable components.</p>
+<h3>Research Methodology</h3>
+<p>Plan rigorous research using appropriate methods, ethical practices, and critical analysis.</p>
+<h3>User Experience Design</h3>
+<p>Translate user research into intuitive experiences through information architecture, prototyping, and usability testing.</p>
+</div></section>
+<section id="bio"><h2>Appointments</h2>
+<div class="section-body">
+<nav class="background-nav" aria-label="Background sections"><a href="#bio">Appointments</a><a href="#education">Education</a><a href="#service">Academic service</a><a href="#training">Training</a><a href="#awards">Awards</a></nav><div class="dated-entry">
+<span class="date">Jul 2026 - now</span><div class="entry-copy">
+					
+					Lecturer at the <a href="https://uii.ueh.edu.vn/vi/" target="_blank" rel="noopener noreferrer">UEH Institute of Innovation</a>, University of Economics Ho Chi Minh City (UEH), Vietnam. 
+				</div>
+</div>
+				<div class="dated-entry">
+<span class="date">Dec 2025 - Jun 2026</span><div class="entry-copy">
+					
+					Lecturer and Head of the Digital Neurotech Research Group at <a href="https://tdmu.edu.vn/" target="_blank" rel="noopener noreferrer">Thu Dau Mot University</a>, Vietnam. 
+				</div>
+</div>
+				<div class="dated-entry">
+<span class="date">Oct 2024 - Present</span><div class="entry-copy">
+					
+					Co-founder at <a href="https://brainlife.ai/" target="_blank" rel="noopener noreferrer">Brain-Life Link Technology JSC.</a>
+				</div>
+</div>													
+				<div class="dated-entry">
+<span class="date">Feb 2023 - Nov 2025</span><div class="entry-copy">
+					
+					Lecturer at the <a href="https://it.hcmiu.edu.vn/" target="_blank" rel="noopener noreferrer"> School of Computer Science and Engineering </a> , International University, VNU-HCM, Vietnam. 
+				</div>
+</div>
+				<div class="dated-entry">
+<span class="date">July 2018 - Dec 2022</span><div class="entry-copy">
+					
+					Research Fellow at the <a href="http://www.sussex.ac.uk/psychology/sibg/" target="_blank" rel="noopener noreferrer"> Sussex Ingestive Behaviour Group </a> , School of Psychology, University of Sussex, Brighton, UK. 
+				</div>
+</div>
+				<div class="dated-entry">
+<span class="date">July 2015 - July 2018</span><div class="entry-copy">
+					
+					Research Fellow at the <a href="https://www.sussex.ac.uk/schi/" target="_blank" rel="noopener noreferrer"> Sussex Computer Human Interaction (SCHI) Lab </a> , School of Engineering and Informatics, University of Sussex, Brighton, UK. 
+				</div>
+</div>
+				<div class="dated-entry">
+<span class="date">July 2014 - July 2015</span><div class="entry-copy">
+					
+					Research Assistant at the <a href="http://www.biglab.co.uk/" target="_blank" rel="noopener noreferrer"> Bristol Interaction &amp; Graphics (BIG) Lab </a> , Faculty of Engineering, University of Bristol, Bristol, UK. 
+				</div>
+</div>
+				<div class="dated-entry">
+<span class="date">May 2014 - July 2014</span><div class="entry-copy">
+					
+					Research Assistant at the SPHERE Group, Faculty of Engineering, University of Bristol, Bristol, UK. 
+				</div>
+</div>
+				<div class="dated-entry">
+<span class="date">Dec 2012 - May 2013</span><div class="entry-copy">
+					
+					Research Fellow at the <a href="https://www.icd.riec.tohoku.ac.jp/en/" target="_blank" rel="noopener noreferrer"> Interactive Content Design (ICD) Lab </a> , Research Institute of Electrical Communication, Tohoku University, Sendai, Japan. 
+				</div>
+</div>
+				<div class="dated-entry">
+<span class="date">Jan 2009 - Mar 2009</span><div class="entry-copy">
+					
+					Software Engineer at Toshiba Software Development Vietnam, Hanoi, Vietnam. 
+				</div>
+</div>
+				<div class="dated-entry">
+<span class="date">Aug 2006 - Dec 2006</span><div class="entry-copy">
+					
+					System Administrator at BankNetVN, Hanoi, Vietnam. 
+				</div>
+</div>
+				<div class="dated-entry">
+<span class="date">Jun 2005 - Jun 2006</span><div class="entry-copy">
+					
+					Research Assistant at R&amp;D Lab, Hanoi University of Science and Technology, Hanoi, Vietnam. 
+				</div>
+</div>
+				</div></section>
+<section id="education"><h2>
+					Education 
+				</h2>
+				<div class="section-body">
+<div class="dated-entry">
+<span class="date">2010 - 2014</span><div class="entry-copy">
+					
+					PhD in Computer Science (Human-Computer Interaction), University of Bristol, Bristol, UK. 
+				</div>
+</div>
+				<div class="dated-entry">
+<span class="date">2007 - 2008</span><div class="entry-copy">
+					
+					MSc in Computer Science (Internet Technology with Security), University of Bristol, Bristol, UK. 
+				</div>
+</div>
+				<div class="dated-entry">
+<span class="date">2001 - 2006</span><div class="entry-copy">
+					
+					BSc in Electronics and Telecommunications, Hanoi University of Science and Technology, Hanoi, Vietnam. 
+				</div>
+</div>
+				</div></section><section id="service"><h2>Academic service</h2>
+				<div class="section-body">
+<p>
+					<b> ASSOCIATE JOURNAL EDITOR </b> <br>
+					• <a href="https://www.sciencedirect.com/journal/international-journal-of-human-computer-studies" target="_blank" rel="noopener noreferrer">International Journal of Human-Computer Studies</a> - <a href="https://www.scimagojr.com/journalsearch.php?q=12960&amp;tip=sid" target="_blank" rel="noopener noreferrer">Q1 (SJR 2025)</a>. <br>
+					• <a href="https://www.frontiersin.org/journals/human-neuroscience" target="_blank" rel="noopener noreferrer">Frontiers in Human Neuroscience</a> - <a href="https://www.scimagojr.com/journalsearch.php?q=19700175164&amp;tip=sid" target="_blank" rel="noopener noreferrer">Q1 (SJR 2025, best quartile)</a>.<br>
+					• <a href="https://www.frontiersin.org/journals/computer-science/sections/human-media-interaction" target="_blank" rel="noopener noreferrer">Frontiers in Computer Science (Human-Media Interaction)</a> - <a href="https://www.scimagojr.com/journalsearch.php?q=21101062832&amp;tip=sid" target="_blank" rel="noopener noreferrer">Q2 (SJR 2025)</a>. 
+				</p>
+
+<p><b> TRACK CHAIR </b><br>
+• Human Computer Interaction, International Symposium on Information and Communication Technology (SoICT): <a href="https://soict.org/" target="_blank" rel="noopener noreferrer">2024, 2025, 2026</a>.
+</p>
+<p><b> PROGRAM COMMITTEE MEMBER </b><br>
+• ACM CHI Conference on Human Factors in Computing Systems: <a href="https://chi2023.acm.org/" target="_blank" rel="noopener noreferrer">2023</a>, <a href="https://chi2024.acm.org/" target="_blank" rel="noopener noreferrer">2024</a>, <a href="https://chi2025.acm.org/" target="_blank" rel="noopener noreferrer">2025</a>, <a href="https://chi2026.acm.org/" target="_blank" rel="noopener noreferrer">2026</a>, <a href="https://chi2027.acm.org/" target="_blank" rel="noopener noreferrer">2027</a>.<br>
+• International ACM Conference on Automotive User Interfaces and Interactive Vehicular Applications (AutomotiveUI): <a href="https://www.auto-ui.org/23/" target="_blank" rel="noopener noreferrer">2023</a>.<br>
+• IFIP TC.13 International Conference on Human-Computer Interaction (INTERACT): 2019, <a href="https://www.interact2021.org/" target="_blank" rel="noopener noreferrer">2021</a>, <a href="https://interact2023.org/" target="_blank" rel="noopener noreferrer">2023</a>.<br>
+• International Workshop on Multisensory Approaches to Human-Food Interaction (MHFI): 2017, 2018.<br>
+• ACM Multimedia Conference (MM): 2017.<br>
+• Workshop on Affective Brain-Computer Interaction (aBCI): 2015.<br>
+• International Conference on Entertainment Computing (ICEC): 2012, 2013.
+</p>
+				<p>
+					<b> ORGANIZING COMMITTEE MEMBER </b> <br>
+					• CHI 2016 Workshop on “Touch, Taste, &amp; Smell User Interfaces: The Future of Multisensory HCI”. 
+				</p>
+				<p>
+					<b> CONFERENCE REVIEWING </b> <br>
+					CHI, UIST, ICMI, DIS, INTERACT, TEI, MM, OzCHI, MobileHCI, UbiComp, ICEC, EICS, 3DUI 
+				</p>
+				<p>
+					<b> JOURNAL REVIEWING </b> <br>
+					ToCHI, IJHCS, Quality and User Experience, Interacting with Computers 
+				</p>
+				</div></section><section id="training"><h2>Training and certificates</h2>
+				<div class="section-body">
+<p>
+					• Starting to Teach - University of Sussex<br>
+					• Statistical Analysis of fMRI Data - Johns Hopkins Bloomberg School of Public Health<br>
+					• MRI Safety Training - CRICBRistol<br>
+					• First Aid for Appointed Person - British Red Cross<br>
+					• SPM course on using Statistical Parametric Mapping - Welcome Trust Centre for Neuroimaging<br>
+				</p>
+				</div></section><section id="awards"><h2>Honours and awards</h2>
+				<div class="section-body">
+<p>
+					• <b> Best demo award </b> (voted by audience) at ISS 2017.<br>
+					• <b> Honorable mention paper award </b> (top 5% submissions) at ACE 2013.<br>
+					• <b> Best paper award </b> (top 1% submissions) at CHI 2012.<br>
+				</p>
+			</div></section><section id="contact"><h2>Contact</h2>
+<div class="section-body">
+<p><a href="mailto:thanhvc@ueh.edu.vn">thanhvc@ueh.edu.vn</a>
+<p class="meta">UEH Institute of Innovation · Ho Chi Minh City, Vietnam</p>
+
+<p>
+<!--
+				<h3>Previous institutional contact details</h3>
+				The best way to contact me is to send an email (below). 
+				</p>
+				<ul class="contact">
+					<li class="icon solid fa-envelope"> <a href="mailto:vcthanh@hcmiu.edu.vn"> vcthanh@hcmiu.edu.vn </a> </li>
+					<li class="icon solid fa-envelope"> <a href="mailto:C.Vi@sussex.ac.uk"> C.Vi@sussex.ac.uk </a> </li>
+					<li class="icon solid fa-envelope"> <a href="mailto:cv7661@my.bristol.ac.uk"> cv7661@my.bristol.ac.uk </a> </li>
+					<li class="icon solid fa-phone"> +84 (0) 28 37244270 </li>
+					<li class="icon solid fa-home"> O1.610, International University.<br>
+					Quarter 6, Linh Trung Ward, Thu Duc District, HCM City, Vietnam </li>
+				</ul>
+-->
+			</div></section></main><footer>© Chi Thanh Vi · <a href="https://www.facebook.com/vichithanh">Facebook</a> · <a href="https://twitter.com/light8x">Twitter</a><a href="#home" class="back-top">Back to top</a></footer>
+<script>
+// Navigation is progressive enhancement; every anchor works without JavaScript.
+if ('IntersectionObserver' in window) {
+ const links=[...document.querySelectorAll('header nav a')];
+ const groups={education:'bio',service:'bio',training:'bio',awards:'bio'};
+ const observer=new IntersectionObserver(entries=>{
+  for(const entry of entries) if(entry.isIntersecting){
+   const id=groups[entry.target.id]||entry.target.id;
+   links.forEach(link=>{if(link.hash==='#'+id)link.setAttribute('aria-current','location');else link.removeAttribute('aria-current');});
+  }
+ },{rootMargin:'-10% 0px -65% 0px',threshold:0});
+ document.querySelectorAll('main>section').forEach(section=>observer.observe(section));
+}
+</script>
+<script async src="https://d1bxh8uas1mnw7.cloudfront.net/assets/embed.js"></script>
+</body>
+</html>
